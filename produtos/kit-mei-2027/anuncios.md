@@ -1,0 +1,65 @@
+# Anúncios — Kit MEI 2027
+
+Estrutura de teste sugerida: **1 campanha de vendas**, 1 conjunto aberto (Brasil, 25–60
+anos, sem interesses) e de **6 a 8 anúncios** abaixo. Orçamento inicial: R$ 30–50/dia por 7
+dias. Desligue o que tiver custo por compra > R$ 27 depois de ~R$ 60 gastos; mantenha os
+vencedores.
+
+> Regras da Meta: não use selos do governo e não diga "o governo vai te pagar". Não use
+> frases que afirmam algo pessoal ("Você está endividado?"). Prefira "MEI com DAS atrasado".
+
+---
+
+## A1 · Teto (curiosidade)
+- **Gancho (3 s, texto na tela):** "Quanto você ainda pode faturar no MEI em 2027?"
+- **Texto:** O teto do MEI sobe para R$ 110 mil em 2027, mas até 31/12 ainda vale R$ 81 mil. A Planilha MEI 2027 mostra em segundos quanto ainda cabe e avisa quando você chega perto. Kit completo por R$ 27.
+- **Título:** Quanto ainda cabe no seu teto?
+- **Formato:** vídeo 9:16, tela da planilha com o número "quanto ainda cabe" mudando.
+
+## A2 · Pix (quebra de crença)
+- **Gancho:** "Esse Pix NÃO é faturamento." (mostrar Pix da mãe / transferência pessoal)
+- **Texto:** Muito MEI acha que estourou o teto porque soma todo Pix que entra. Transferência pessoal, empréstimo e reembolso não contam. O Kit MEI 2027 te mostra o que entra e o que não entra, e a planilha separa sozinha.
+- **Título:** O que conta como faturamento do MEI
+- **Formato:** vídeo falado (rosto) ou carrossel "Conta x Não conta".
+
+## A3 · Perdão (notícia)
+- **Gancho:** "A lei do perdão das dívidas do MEI já foi sancionada. Mas tem condição."
+- **Texto:** A LC 238/2026 prevê perdão de dívidas federais do MEI até 13/10/2026, mas as fontes indicam que é preciso manter os DAS de 2027 em dia. O Kit MEI 2027 explica o que entra, o que fica de fora e traz um checklist de 5 perguntas.
+- **Título:** Perdão do MEI: o que você precisa fazer
+- **Formato:** estático com 3 tópicos ("Entra · Fica de fora · Condição").
+
+## A4 · Perdão (erro a evitar)
+- **Gancho:** "Leia antes de pagar DAS atrasado."
+- **Texto:** O que já foi pago não é devolvido. Antes de quitar dívidas antigas do MEI, entenda se elas podem entrar no perdão da LC 238/2026. Guia + planilha + checklist por R$ 27.
+- **Título:** Antes de pagar dívida do MEI
+- **Formato:** vídeo curto, texto grande na tela.
+
+## A5 · DASN (prazo)
+- **Gancho:** "Quanto o seu MEI faturou em 2026?"
+- **Texto:** A declaração anual vence em 31 de maio. Lance o que recebeu e a planilha te entrega os números prontos para copiar na DASN. Sem sufoco no último dia.
+- **Título:** DASN pronta para copiar
+- **Formato:** vídeo de tela (lançar 3 entradas → aba Resumo DASN).
+
+## A6 · Plano do ano
+- **Gancho:** "O que todo MEI precisa fazer em 2027, mês a mês."
+- **Texto:** Janeiro: DAS e conferir o perdão. Maio: DASN. Julho: conferir o teto. O Kit MEI 2027 traz o calendário completo e a planilha que avisa tudo. R$ 27, pagamento único.
+- **Título:** Seu MEI organizado para 2027
+- **Formato:** carrossel com 5 cards (um por período).
+
+## A7 · Comenta MEI (captação por direct)
+- **Gancho:** "Comenta MEI que eu te mando a planilha que calcula seu teto de 2027."
+- **Texto:** Comenta "MEI" aqui embaixo que eu te mando no direct o link do Kit MEI 2027: guia da lei nova + planilha de teto, DAS e DASN.
+- **Formato:** vídeo falado. Exige responder os comentários (ou automação do Instagram).
+
+## A8 · Prova social (usar só quando tiver)
+- **Gancho:** "⭐⭐⭐⭐⭐ O que os MEIs estão dizendo do Kit MEI 2027"
+- **Texto:** depoimentos reais com autorização.
+- **Formato:** prints. **Não usar antes de ter avaliações reais.**
+
+---
+
+## Roteiro de vídeo de 15 s (base para A1, A2 e A5)
+1. **0–3 s:** pergunta do gancho em texto grande + rosto ou tela da planilha.
+2. **3–9 s:** mostrar o problema ("somei todo Pix e achei que passei do teto").
+3. **9–13 s:** mostrar a planilha resolvendo (número verde "OK", quanto ainda cabe).
+4. **13–15 s:** "Kit MEI 2027 por R$ 27. Link aqui embaixo."
