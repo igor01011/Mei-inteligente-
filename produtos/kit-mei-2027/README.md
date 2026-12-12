@@ -7,7 +7,12 @@ Nasceu do dossiê `espionagem/2026-12-12-ebooks-mei.md`: o mercado de MEI está 
 
 | Arquivo | O que é |
 |---|---|
-| `guia-mei-2027.md` | Guia principal (11 capítulos). Exportar para PDF antes de entregar. |
+| `entrega/Guia-MEI-2027.pdf` | **Guia pronto para entregar** (gerado a partir de `guia-mei-2027.md`) |
+| `entrega/Bonus-Kit-MEI-2027.pdf` | **Bônus prontos para entregar** |
+| `pagina/index.html` | **Página de vendas pronta** (com imagens em `pagina/img/`) |
+| `imagens/` | Mockup, capas, print da planilha e artes dos anúncios |
+| `REVISAO.md` | O que foi revisado e melhorado |
+| `guia-mei-2027.md` | Texto do guia (11 capítulos) |
 | `planilha-mei-2027.xlsx` | Planilha: Painel do teto, Lançamentos, Calendário de DAS/DASN, Resumo DASN, Checklist Perdão. |
 | `bonus/1-checklist-fechamento-2026.md` | Bônus 1 |
 | `bonus/2-calendario-mei-2027.md` | Bônus 2 |
@@ -40,7 +45,6 @@ Nasceu do dossiê `espionagem/2026-12-12-ebooks-mei.md`: o mercado de MEI está 
 ## Antes de publicar (obrigatório)
 
 - [ ] Revisar o guia com as fontes oficiais (gov.br/mei) e, se possível, com um contador
-- [ ] Exportar o guia para PDF com capa
 - [ ] Testar a planilha no Google Planilhas e no celular
 - [ ] Não usar a âncora "de R$ 97" se ela não for real
 - [ ] Não usar depoimentos inventados

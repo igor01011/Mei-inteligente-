@@ -12,6 +12,15 @@
 
 ---
 
+## Como usar este guia
+
+- **Sem tempo?** Leia o capítulo 1 (1 página) e o capítulo 9 (o plano do ano).
+- **Tem DAS atrasado?** Vá direto ao capítulo 6.
+- **Vai declarar?** Capítulo 8.
+- Ao longo do guia, os quadros **📊 Na planilha** mostram onde cada assunto aparece na
+  Planilha MEI 2027, e os quadros **⚠️ Em aberto** mostram o que ainda depende de
+  regulamentação.
+
 ## Sumário
 
 1. O MEI em 2027 em 1 página
@@ -128,8 +137,13 @@ passou, ou declarar errado na DASN.
 **Dica que resolve 90% dos problemas:** tenha **uma conta só para o MEI** e não use ela para
 gastos pessoais.
 
+**Faturamento não é lucro.** Se você faturou R$ 9 mil no mês e gastou R$ 4 mil com
+material, embalagem e taxas, o seu lucro foi R$ 5 mil. O teto do MEI olha o faturamento;
+o seu bolso sente o lucro. Acompanhe os dois.
+
 > 📊 **Na planilha:** em *Lançamentos*, escolha o tipo de cada entrada. Só "Venda de
-> mercadoria" e "Prestação de serviço" entram no faturamento.
+> mercadoria" e "Prestação de serviço" entram no faturamento. Em *Despesas*, lance os
+> gastos do negócio: o *Painel* mostra o seu lucro de verdade.
 
 ---
 
@@ -160,9 +174,7 @@ gastos pessoais.
 2. **Não pague dívida antiga às pressas antes de entender se ela entra no perdão.** O que
    já foi pago não é devolvido.
 3. **A partir de janeiro de 2027, pague todo DAS até o dia 20.**
-
-> ✅ **Na planilha:** a aba *Checklist Perdão* faz uma triagem em 5 perguntas, e a aba
-> *Calendário* avisa se algum DAS ficou atrasado.
+4. 📊 Na planilha, faça a triagem da aba *Checklist Perdão* e acompanhe os DAS na aba *Calendário*.
 
 ---
 
@@ -171,7 +183,7 @@ gastos pessoais.
 - **O que é:** a guia única que paga o INSS do MEI e, conforme a atividade, ICMS e/ou ISS.
 - **Quanto é:** um valor fixo por mês (5% do salário mínimo de INSS, mais R$ 1 de ICMS e/ou
   R$ 5 de ISS, conforme a atividade). Muda todo ano junto com o salário mínimo: confira o
-  valor de 2027 no app MEI.
+  valor de 2027 no app MEI. (O MEI caminhoneiro tem regra própria, com INSS de 12%.)
 - **Quando vence:** **dia 20 de cada mês**, referente ao mês anterior.
 - **Como pagar:** app MEI, Portal do Simples Nacional (PGMEI), Pix ou código de barras. Dá
   para ativar o **débito automático**.

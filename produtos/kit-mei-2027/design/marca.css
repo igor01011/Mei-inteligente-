@@ -1,0 +1,10 @@
+/* Identidade visual do Kit MEI 2027 */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap');
+:root{
+  --verde:#1F7A4D; --verde-esc:#0F3D2A; --verde-claro:#E8F5EE;
+  --amarelo:#F5B700; --amarelo-claro:#FFF4D1; --creme:#FFFBF2;
+  --texto:#1C2421; --cinza:#5B6661; --linha:#DDE5E0;
+  --vermelho:#C0392B; --vermelho-claro:#FDECEA;
+  --titulo:'Poppins','Inter',system-ui,sans-serif;
+  --corpo:'Inter',system-ui,sans-serif;
+}

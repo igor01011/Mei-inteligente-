@@ -1,0 +1,46 @@
+@page{size:A4;margin:18mm 17mm 20mm 17mm;
+  @bottom-center{content:counter(page);font-family:Inter;font-size:9pt;color:#5B6661}}
+@page :first{margin:0}
+*{box-sizing:border-box}
+body{font-family:var(--corpo);color:var(--texto);font-size:10.2pt;line-height:1.5;margin:0}
+.capa{height:297mm;width:210mm;background:radial-gradient(circle at 85% 18%,#2B9A63 0,transparent 38%),radial-gradient(circle at 10% 95%,#1F7A4D 0,transparent 45%),var(--verde-esc);color:#fff;position:relative;padding:22mm 20mm;page-break-after:always;overflow:hidden}
+.capa-topo{font-family:var(--titulo);font-weight:700;letter-spacing:.18em;font-size:11pt;color:var(--amarelo)}
+.capa-meio{position:absolute;top:70mm;left:20mm;right:20mm}
+.capa-sobre{font-family:var(--titulo);font-weight:600;font-size:16pt;opacity:.9}
+.capa h1{font-family:var(--titulo);font-weight:800;font-size:96pt;line-height:.92;margin:6mm 0 0;letter-spacing:-.02em}
+.capa h1 span{color:var(--amarelo)}
+.capa-sub{font-size:15pt;line-height:1.45;max-width:140mm;margin-top:10mm;opacity:.95}
+.capa-chips{list-style:none;padding:0;display:flex;gap:4mm;margin-top:8mm}
+.capa-chips li{border:1.5px solid rgba(255,255,255,.5);border-radius:99px;padding:2mm 5mm;font-size:10.5pt;font-weight:600}
+.capa-icone{position:absolute;right:18mm;bottom:40mm;transform:rotate(-8deg);filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+.capa-rodape{position:absolute;bottom:14mm;left:20mm;right:20mm;font-size:9pt;opacity:.75}
+.intro{background:var(--amarelo-claro);border-left:5px solid var(--amarelo);padding:5mm 6mm;border-radius:3mm;margin-bottom:6mm}
+h2{font-family:var(--titulo);font-weight:800;color:var(--verde-esc);font-size:20pt;line-height:1.2;margin:0 0 4mm}
+h2.cap{page-break-before:always;padding-top:2mm;border-top:6px solid var(--amarelo);padding-top:5mm}
+h2#como-usar-este-guia,h2#sumário{font-size:16pt}
+h3{font-family:var(--titulo);font-weight:700;color:var(--verde);font-size:13pt;margin:6mm 0 2mm}
+p{margin:0 0 3mm}
+strong{color:#0d2a1e}
+a{color:var(--verde)}
+ul,ol{padding-left:6mm;margin:0 0 3mm}
+li{margin-bottom:1.2mm}
+table{width:100%;border-collapse:collapse;margin:3mm 0 5mm;font-size:9.8pt;page-break-inside:avoid}
+th{background:var(--verde);color:#fff;text-align:left;padding:2.4mm 3mm;font-family:var(--titulo);font-weight:600}
+td{padding:1.6mm 3mm;border-bottom:1px solid var(--linha);vertical-align:top}
+tr:nth-child(even) td{background:#F6FAF7}
+blockquote{margin:4mm 0;padding:3.5mm 5mm;border-radius:3mm;background:#F3F5F4;border-left:5px solid #9AA7A1}
+blockquote p:last-child{margin:0}
+blockquote.planilha{background:var(--verde-claro);border-left-color:var(--verde)}
+p.aberto,.aberto-box{background:var(--amarelo-claro);border-left:5px solid var(--amarelo);padding:3mm 5mm;border-radius:3mm}
+.aberto-box h3{margin-top:0;color:#8a6500}
+.fig{margin:3mm 0 4mm;padding:3.5mm;background:var(--creme);border:1px solid #F1E6C8;border-radius:4mm;page-break-inside:avoid;text-align:center}
+.fig svg{width:100%;height:auto;max-height:58mm}
+.fig.foto img{width:88%;border-radius:2mm;box-shadow:0 2mm 6mm rgba(0,0,0,.12)}
+figcaption{font-size:8.8pt;color:var(--cinza);margin-top:2mm}
+hr{display:none}
+.contracapa{page-break-before:always;height:240mm;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:0 15mm}
+.contracapa h2{font-size:30pt}
+.contracapa p{font-size:14pt}
+.contracapa .pequeno{font-size:9pt;color:var(--cinza);margin-top:20mm}
+h2[id^="6-"] + .fig svg{max-height:44mm}
+h2[id^="6-"] ~ ul li{margin-bottom:.6mm}
