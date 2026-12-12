@@ -54,7 +54,7 @@ Para mudar a paleta de novo, edite `design/marca.css`, `design/figuras.py` e as 
 - [ ] Revisão do guia por um contador
 - [x] Produto "Kit MEI 2027" criado na Kiwify (R$ 27, checkout https://pay.kiwify.com.br/v8EF8Np), com order bump do Kit MEI Organizado por R$ 17,90; link já colocado na `pagina/index.html`
 - [x] Guia, planilha e bônus publicados na área de membros (módulo "Kit MEI 2027 — Seus materiais", 4 aulas com anexos)
-- [ ] Publicar a página de vendas e cadastrar o endereço dela no produto (`sales_page_url`)
+- [x] Página de vendas publicada no Netlify: https://kit-mei-2027-sgt2.netlify.app/ (projeto `kit-mei-2027-sgt2`, aberto ao público) e cadastrada no produto da Kiwify
 - [x] Pixel do Facebook 1156221866781167 ligado no produto novo, com disparo de compra no Pix gerado
 - [ ] Colocar a chave da API de conversões do Facebook no painel da Kiwify (Configurações do produto → pixel)
 - [x] Módulos de exemplo da Kiwify escondidos dos compradores (movidos para a turma "Oculta (módulos de exemplo)"); se quiser, apague-os no painel
