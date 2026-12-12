@@ -57,7 +57,7 @@ Para mudar a paleta de novo, edite `design/marca.css`, `design/figuras.py` e as 
 - [ ] Publicar a página de vendas e cadastrar o endereço dela no produto (`sales_page_url`)
 - [x] Pixel do Facebook 1156221866781167 ligado no produto novo, com disparo de compra no Pix gerado
 - [ ] Colocar a chave da API de conversões do Facebook no painel da Kiwify (Configurações do produto → pixel)
-- [ ] Apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas" e "Organizando o Conteúdo") no fim do curso
+- [x] Módulos de exemplo da Kiwify escondidos dos compradores (movidos para a turma "Oculta (módulos de exemplo)"); se quiser, apague-os no painel
 - [ ] Publicar a página com domínio próprio
 - [ ] Depoimentos reais, quando houver (a página não tem nenhum inventado)
 - [ ] Testar a planilha no Google Planilhas
