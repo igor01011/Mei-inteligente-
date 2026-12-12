@@ -65,21 +65,24 @@ O quiz repassa os UTMs do anúncio para o checkout. Use `?utm_source=fb&utm_camp
 ### Q1 · Teste (curiosidade)
 - **Gancho:** "Seu MEI está pronto para a lei nova? Faça o teste grátis de 3 minutos."
 - **Texto:** 13 perguntas rápidas e você descobre se corre risco de passar do teto, perder o perdão das dívidas ou errar a declaração. Sem cadastro: o resultado aparece na hora.
-- **Botão:** Saiba mais · **Criativo:** print da tela de resultado (nota + barras).
+- **Botão:** Saiba mais · **Criativo:** `imagens/anuncio-q1.png`
 
 ### Q2 · Nota (desafio)
 - **Gancho:** "Qual é a nota do seu MEI para 2027? A maioria não passa de 60."
 - **Texto:** Teto de R$ 110 mil, perdão das dívidas e DASN: responda o diagnóstico e veja a sua nota de 0 a 100, com o que corrigir antes de janeiro.
+- **Criativo:** `imagens/anuncio-q2.png` (feed) e `imagens/stories-sq2.png` (stories)
 - **Obs.:** só use "a maioria não passa de 60" depois de medir as notas reais; até lá, use "Qual é a nota do seu MEI para 2027?".
 
 ### Q3 · Projeção (personalizado)
 - **Gancho:** "Quanto ainda cabe no teto do seu MEI em 2027? Descubra em 3 minutos."
+- **Criativo:** `imagens/anuncio-q3.png`
 - **Texto:** Diga quanto entra por mês e o diagnóstico calcula a sua projeção para o ano, quanto ainda cabe no teto e os riscos do seu MEI. Grátis e sem cadastro.
 
 ### Q4 · Perdão (versão do quiz focada no perdão)
 - **Link:** `https://kit-mei-2027-sgt2.netlify.app/quiz/?tema=perdao&utm_source=fb&utm_campaign=quiz-perdao`
 - **Gancho:** "Seu MEI pode ter as dívidas perdoadas em 2027? Faça o teste grátis."
 - **Texto:** A nova lei prevê o perdão das dívidas federais do MEI, mas só para quem cumprir a condição. Em 3 minutos você vê como está o seu MEI em relação ao perdão, ao teto e à declaração. Sem cadastro e sem CNPJ.
+- **Criativo:** `imagens/anuncio-q4.png` (feed) e `imagens/stories-sq4.png` (stories)
 - **Não usar:** "seu MEI está em risco", "seu CNPJ vai ser cancelado" (tom de golpe; ver `espionagem/2026-12-12-quiz-mei.md`).
 
 ### Eventos do pixel no quiz (para criar conversões personalizadas)
