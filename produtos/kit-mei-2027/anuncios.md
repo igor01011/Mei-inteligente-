@@ -58,6 +58,26 @@ vencedores.
 
 ---
 
+## Q1–Q3 · Anúncios para o quiz (destino: /quiz/)
+Funil: anúncio → **Diagnóstico MEI 2027** (13 perguntas, ~3 min) → resultado personalizado → oferta de R$ 27.
+O quiz repassa os UTMs do anúncio para o checkout. Use `?utm_source=fb&utm_campaign=quiz` no link.
+
+### Q1 · Teste (curiosidade)
+- **Gancho:** "Seu MEI está pronto para a lei nova? Faça o teste grátis de 3 minutos."
+- **Texto:** 13 perguntas rápidas e você descobre se corre risco de passar do teto, perder o perdão das dívidas ou errar a declaração. Sem cadastro: o resultado aparece na hora.
+- **Botão:** Saiba mais · **Criativo:** print da tela de resultado (nota + barras).
+
+### Q2 · Nota (desafio)
+- **Gancho:** "Qual é a nota do seu MEI para 2027? A maioria não passa de 60."
+- **Texto:** Teto de R$ 110 mil, perdão das dívidas e DASN: responda o diagnóstico e veja a sua nota de 0 a 100, com o que corrigir antes de janeiro.
+- **Obs.:** só use "a maioria não passa de 60" depois de medir as notas reais; até lá, use "Qual é a nota do seu MEI para 2027?".
+
+### Q3 · Projeção (personalizado)
+- **Gancho:** "Quanto ainda cabe no teto do seu MEI em 2027? Descubra em 3 minutos."
+- **Texto:** Diga quanto entra por mês e o diagnóstico calcula a sua projeção para o ano, quanto ainda cabe no teto e os riscos do seu MEI. Grátis e sem cadastro.
+
+---
+
 ## Roteiro de vídeo de 15 s (base para A1, A2 e A5)
 1. **0–3 s:** pergunta do gancho em texto grande + rosto ou tela da planilha.
 2. **3–9 s:** mostrar o problema ("somei todo Pix e achei que passei do teto").

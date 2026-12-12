@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnóstico MEI 2027 — Seu MEI está pronto para a nova lei?</title>
+<meta name="description" content="Teste grátis de 3 minutos: descubra se o seu MEI está seguro com o novo teto, o perdão das dívidas e as obrigações de 2027.">
+<meta property="og:title" content="Diagnóstico MEI 2027 — teste grátis de 3 minutos">
+<meta property="og:description" content="Descubra se o seu MEI está pronto para o novo teto, o perdão das dívidas e a declaração anual.">
+<meta property="og:image" content="../img/mockup-kit.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--az:#1E4FD8;--btn:#2563EB;--nv:#0B1F3A;--cl:#EAF0FD;--ceu:#38BDF8;--cr:#F6F8FB;--tx:#1A2433;--ci:#5B6676;--ok:#16A34A;--at:#F59E0B;--rk:#DC2626}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tx);background:var(--cr);line-height:1.55;font-size:17px;min-height:100vh}
+.top{background:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(165deg,#0B1F3A,#0F2B55);color:#fff;padding:14px 0}
+
+.marca{font:700 15px Inter;letter-spacing:.04em}.marca b{color:var(--ceu)}
+.etapa{font-size:13px;color:#C8D3E3}
+.w{max-width:640px;margin:0 auto;padding:0 18px}
+.barra{height:6px;background:rgba(255,255,255,.15);border-radius:6px;margin-top:12px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:var(--ceu);border-radius:6px;transition:width .35s}
+main{padding:26px 0 60px}
+.tela{display:none;animation:in .3s ease}.tela.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{background:#fff;border:1px solid #E5E9F0;border-radius:16px;padding:26px 22px;box-shadow:0 6px 24px rgba(11,31,58,.06)}
+.bloco{font:700 12px Inter;letter-spacing:.16em;color:var(--az);text-transform:uppercase;margin-bottom:8px}
+h1{font-size:clamp(28px,6vw,38px);line-height:1.12;letter-spacing:-.02em;margin:0 0 12px;color:var(--nv);font-weight:800}
+h2{font-size:clamp(21px,4.6vw,25px);line-height:1.25;letter-spacing:-.01em;margin:0 0 6px;color:var(--nv);font-weight:800}
+.sub{color:var(--ci);font-size:15px;margin:0 0 18px}
+.ops{display:grid;gap:10px;margin-top:16px}
+.op{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:#fff;border:2px solid #E2E8F0;border-radius:12px;padding:15px 16px;font:500 16px Inter;color:var(--tx);cursor:pointer;transition:border-color .15s,background .15s}
+.op:hover{border-color:#9DB5F3;background:#F8FAFF}
+.op .l{flex:none;width:30px;height:30px;border-radius:8px;background:var(--cl);color:var(--az);font:700 14px/30px Inter;text-align:center}
+.op.sel{border-color:var(--az);background:var(--cl)}.op.sel .l{background:var(--az);color:#fff}
+.btn{display:block;width:100%;text-align:center;background:var(--btn);color:#fff;font:700 18px Inter;padding:17px 22px;border:0;border-radius:12px;text-decoration:none;cursor:pointer;box-shadow:0 8px 22px rgba(37,99,235,.32)}
+.btn:hover{background:#1D4ED8}
+.btn.sec{background:#fff;color:var(--az);border:2px solid #C9D7FA;box-shadow:none}
+.voltar{background:none;border:0;color:var(--ci);font:500 14px Inter;cursor:pointer;margin-top:14px;padding:6px 0}
+.hero-ic{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}
+.pill{background:var(--cl);color:var(--nv);font:600 14px Inter;padding:8px 12px;border-radius:30px}
+.info{background:var(--nv);color:#fff;border-radius:16px;padding:26px 22px}
+.info .bloco{color:var(--ceu)}.info h2{color:#fff}.info p{color:#D6DEEA;margin:8px 0 0}
+.info .num{font:800 44px Inter;color:var(--ceu);letter-spacing:-.02em;line-height:1.1;margin:10px 0 4px}
+.info .btn{margin-top:22px;background:var(--ceu);color:var(--nv);box-shadow:none}
+.tag{display:inline-block;font:700 12px Inter;padding:4px 10px;border-radius:20px;margin-top:12px}
+.tag.ok{background:#DCFCE7;color:#166534}.tag.at{background:#FEF3C7;color:#92400E}.tag.rk{background:#FEE2E2;color:#991B1B}
+.anal{text-align:center;padding:40px 22px}
+.spin{width:64px;height:64px;border-radius:50%;border:6px solid var(--cl);border-top-color:var(--az);margin:0 auto 20px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.passos{list-style:none;padding:0;margin:18px auto 0;max-width:330px;text-align:left;color:var(--ci);font-size:15px}
+.passos li{padding:5px 0 5px 28px;position:relative;opacity:.35;transition:opacity .3s}
+.passos li.f{opacity:1;color:var(--tx)}.passos li.f:before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.res-top{text-align:center}
+.anel{width:150px;height:150px;margin:6px auto 14px;position:relative}
+.anel svg{transform:rotate(-90deg)}
+.anel .v{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 42px Inter;color:var(--nv)}
+.anel .v small{font:600 13px Inter;color:var(--ci)}
+.areas{display:grid;gap:14px;margin-top:20px}
+.area .t{display:flex;justify-content:space-between;font:600 15px Inter;margin-bottom:6px}
+.area .b{height:10px;background:#EEF2F7;border-radius:10px;overflow:hidden}.area .b i{display:block;height:100%;border-radius:10px;width:0;transition:width 1s}
+.proj{background:var(--cl);border-radius:12px;padding:16px 18px;margin-top:20px;font-size:15px}
+.proj b{color:var(--nv)}
+.alertas{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.alertas li{border-left:4px solid var(--at);background:#FFFBEB;border-radius:8px;padding:12px 14px;font-size:15px}
+.alertas li.rk{border-color:var(--rk);background:#FEF2F2}
+.alertas li.ok{border-color:var(--ok);background:#F0FDF4}
+.alertas small{display:block;color:var(--ci);margin-top:4px;font-size:13px}
+.oferta{background:linear-gradient(165deg,#0B1F3A,#0F2B55);color:#fff;border-radius:18px;padding:26px 22px;margin-top:22px;text-align:center}
+.oferta h2{color:#fff}.oferta p{color:#D6DEEA;font-size:15px}
+.oferta img{width:100%;border-radius:12px;background:#fff;margin:14px 0}
+.oferta ul{list-style:none;padding:0;text-align:left;margin:6px 0 18px;font-size:15px}
+.oferta li{padding:5px 0 5px 28px;position:relative}.oferta li:before{content:"✓";position:absolute;left:0;color:var(--ceu);font-weight:800}
+.preco{font:800 54px Inter;line-height:1;color:#fff;margin:6px 0}.preco small{font-size:22px;color:var(--ceu)}
+.de{color:#A9B6C8;font-size:15px}
+.mini{font-size:13px;color:#A9B6C8;margin-top:10px}
+.acoes{display:grid;gap:10px;margin-top:16px}
+.aviso{font-size:12px;color:var(--ci);text-align:center;margin-top:24px}
+</style></head><body>
+
+<div class="top"><div class="w">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <div class="marca">Diagnóstico <b>MEI 2027</b></div><div class="etapa" id="etapa"></div>
+  </div>
+  <div class="barra"><i id="prog"></i></div>
+</div></div>
+
+<main><div class="w" id="app"></div></main>
+
+<script>
+const CHECKOUT = "https://pay.kiwify.com.br/v8EF8Np";
+const PAGINA = "../";
+
+/* Áreas: teto (faturamento e organização), dividas (DAS e perdão), obrig (declaração, lucro, recibo).
+   r = pontos de risco da resposta (0 bom · 1 atenção · 2 risco). */
+const PERGUNTAS = [
+ {id:"atividade", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Qual é a principal atividade do seu MEI?",
+  ops:[{t:"Comércio ou indústria (vendo produtos)"},{t:"Prestação de serviços"},{t:"Os dois"},{t:"Transporte de cargas (MEI caminhoneiro)"}]},
+ {id:"abertura", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Quando você abriu o seu MEI?",
+  ops:[{t:"Antes de 2026",r:0},{t:"Durante 2026",r:1},{t:"Ainda não abri, vou abrir",r:0}], area:"teto"},
+ {id:"media", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Em 2026, quanto entrou por mês no seu MEI, em média?",
+  sub:"Some tudo o que os clientes pagaram: Pix, cartão, dinheiro e transferência.",
+  ops:[{t:"Até R$ 5 mil",r:0,v:4000},{t:"De R$ 5 mil a R$ 6.750",r:0,v:5900},{t:"De R$ 6.750 a R$ 8.100",r:1,v:7400},{t:"De R$ 8.100 a R$ 9.150",r:2,v:8600},{t:"Mais de R$ 9.150",r:2,v:10200},{t:"Não faço ideia",r:2,v:null}], area:"teto"},
+ {info:"teto"},
+ {id:"anota", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Você anota tudo o que entra no MEI?",
+  ops:[{t:"Sim, anoto toda entrada",r:0},{t:"Às vezes, quando lembro",r:1},{t:"Não, só olho o extrato do banco",r:2}], area:"teto"},
+ {id:"conta", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Você usa a mesma conta para o pessoal e para o negócio?",
+  ops:[{t:"Não, tenho uma conta só do MEI",r:0},{t:"Mais ou menos, às vezes misturo",r:1},{t:"Sim, uso uma conta só para tudo",r:2}], area:"teto"},
+ {info:"pix"},
+ {id:"das", bloco:"Bloco 2 de 3 · Dívidas e perdão", q:"Hoje você tem algum DAS atrasado?",
+  ops:[{t:"Não, está tudo em dia",r:0},{t:"Sim, alguns meses",r:1},{t:"Sim, vários meses",r:2},{t:"Não sei dizer",r:2}], area:"dividas"},
+ {id:"perdao", bloco:"Bloco 2 de 3 · Dívidas e perdão", q:"Você sabia que a nova lei prevê um perdão das dívidas do MEI?",
+  ops:[{t:"Sim, e sei como funciona",r:0},{t:"Ouvi falar, mas não entendi direito",r:1},{t:"Não sabia",r:2}], area:"dividas"},
+ {info:"perdao"},
+ {id:"das27", bloco:"Bloco 2 de 3 · Dívidas e perdão", q:"Em 2027, você consegue pagar o DAS todo mês até o dia 20?",
+  ops:[{t:"Sim, já tenho isso organizado",r:0},{t:"Vou tentar",r:1},{t:"Costumo esquecer ou atrasar",r:2}], area:"dividas"},
+ {id:"dasn", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Você entregou a declaração anual do MEI (DASN) este ano?",
+  ops:[{t:"Sim, entreguei no prazo",r:0},{t:"Entreguei atrasada",r:1},{t:"Não entreguei",r:2},{t:"Não sei o que é isso",r:2}], area:"obrig"},
+ {id:"prazo", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Até quando você precisa entregar a declaração do que faturou em 2026?",
+  ops:[{t:"Até 31 de maio de 2027",r:0},{t:"Até 30 de abril de 2027",r:2},{t:"Até 31 de dezembro de 2026",r:2},{t:"Não sei",r:2}], area:"obrig"},
+ {info:"dasn"},
+ {id:"lucro", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Você sabe quanto sobra de lucro no fim do mês?",
+  ops:[{t:"Sei exatamente",r:0},{t:"Tenho uma ideia",r:1},{t:"Não sei, o dinheiro some",r:2}], area:"obrig"},
+ {id:"recibo", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Você dá nota ou recibo para os seus clientes?",
+  ops:[{t:"Sempre",r:0},{t:"Só quando o cliente pede",r:1},{t:"Nunca",r:2}], area:"obrig"},
+ {id:"medo", bloco:"Última pergunta", q:"Qual é a sua maior preocupação com o MEI em 2027?",
+  ops:[{t:"Passar do teto e deixar de ser MEI"},{t:"Resolver as dívidas e não perder o perdão"},{t:"Errar na declaração anual"},{t:"Organizar as contas e saber o meu lucro"}]}
+];
+
+const INFOS = {
+ teto:{titulo:"O teto do MEI subiu", html:()=>`<div class="num">R$ 110 mil</div><p>é o novo limite de faturamento do MEI em 2027, cerca de <b>R$ 9.166 por mês</b>. Em 2026 o limite ainda é de <b>R$ 81 mil</b> (R$ 6.750 por mês), e em 2028 sobe para R$ 140 mil.</p>${tagMedia()}`},
+ pix:{titulo:"Nem todo Pix conta como faturamento", html:()=>`<p>Conta o que o <b>cliente pagou</b> pela venda ou pelo serviço. Não contam o Pix da sua conta pessoal, o dinheiro de parente, o empréstimo do banco ou um reembolso.</p><p>O problema é que, com tudo misturado na mesma conta, fica difícil provar o que é o quê, e você pode achar que passou do teto (ou que não passou).</p>`},
+ perdao:{titulo:"O perdão tem uma condição", html:()=>`<p>A LC 238/2026 prevê o perdão de <b>dívidas federais do MEI</b> até 13/10/2026, valendo a partir de 01/01/2027.</p><p>A condição é manter o <b>DAS de 2027 em dia</b>. ICMS, ISS, dívidas com bancos e devolução do que já foi pago ficam de fora.</p><p style="font-size:14px;color:#A9B6C8">⚠️ A forma de adesão ainda depende de regulamentação.</p>`},
+ dasn:{titulo:"A data da declaração não mudou", html:()=>`<div class="num">31 de maio</div><p>Até <b>31/05/2027</b> você entrega a declaração anual (DASN-SIMEI) com <b>tudo o que faturou em 2026</b>. Sem as entradas anotadas, essa conta vira um chute, e o chute pode gerar multa.</p>`}
+};
+
+const AREAS = {teto:"Faturamento e teto", dividas:"Dívidas e perdão", obrig:"Declaração e lucro"};
+const ALERTAS = {
+ abertura:{1:["Você abriu em 2026: o seu teto é proporcional aos meses de atividade, não os R$ 81 mil inteiros.","No kit: capítulo 3 do guia; a planilha calcula o proporcional sozinha."]},
+ media:{1:["Pela sua média, 2026 pode fechar acima do teto de R$ 81 mil, mas dentro da margem de 20%.","No kit: capítulo 4 do guia explica o que acontece e o que fazer."],
+        2:["Pela sua média, você pode passar do teto, e passar de 20% pode tirar você do MEI desde janeiro.","No kit: o painel da planilha mostra quanto ainda cabe no teto e avisa antes de estourar."]},
+ anota:{1:["Anotar só às vezes deixa buracos na conta do teto e na declaração.","No kit: aba Lançamentos da planilha, 15 minutos por semana."],2:["Só olhar o extrato não separa o que é faturamento do que não é.","No kit: aba Lançamentos e capítulo Pix x faturamento."]},
+ conta:{1:["Misturar contas confunde o que conta como faturamento.","No kit: capítulo Pix x faturamento do guia."],2:["Uma conta só para tudo é o caminho mais rápido para errar o faturamento.","No kit: capítulo Pix x faturamento do guia."]},
+ das:{1:["Os DAS atrasados podem entrar no perdão, mas só se você seguir a condição.","No kit: Checklist Perdão da planilha, uma triagem em 5 perguntas."],2:["Com vários DAS atrasados (ou sem saber), você corre o risco de ficar fora do perdão.","No kit: Checklist Perdão da planilha e capítulo do perdão no guia."]},
+ perdao:{1:["Entender o perdão pela metade é o jeito mais fácil de perdê-lo.","No kit: capítulo do perdão, com o que entra, o que fica de fora e a condição."],2:["Você ainda não conhecia o perdão, e ele pode zerar dívidas federais do seu MEI.","No kit: capítulo do perdão no guia."]},
+ das27:{1:["Para o perdão valer, o DAS de 2027 precisa estar em dia.","No kit: Calendário do MEI 2027 para imprimir."],2:["Atrasar o DAS em 2027 pode cancelar o perdão das dívidas.","No kit: Calendário 2027 e a aba Calendário da planilha, que marca o que está pago."]},
+ dasn:{1:["Declaração atrasada gera multa.","No kit: aba Resumo DASN da planilha, com os números prontos."],2:["Sem a declaração, o MEI fica irregular e acumula multa.","No kit: aba Resumo DASN e o passo a passo do guia."]},
+ prazo:{2:["O prazo certo é 31/05/2027, para declarar o que você faturou em 2026.","No kit: Calendário 2027 com todas as datas."]},
+ lucro:{1:["Ter só uma ideia do lucro dificulta decidir preço, retirada e investimento.","No kit: aba Despesas da planilha, que calcula o lucro de verdade."],2:["Faturamento não é lucro: sem saber o que sobra, o dinheiro some mesmo.","No kit: aba Despesas e capítulo Faturamento não é lucro."]},
+ recibo:{1:["Dar recibo só quando pedem deixa entradas sem registro.","No kit: Modelo de recibo para MEI, pronto para preencher."],2:["Sem recibo, você perde o registro do que entrou e passa menos confiança ao cliente.","No kit: Modelo de recibo para MEI."]}
+};
+const OFERTA_MEDO = [
+ "Para não passar do teto: a planilha mostra quanto ainda cabe e avisa antes de estourar.",
+ "Para não perder o perdão: guia do perdão, Checklist Perdão e calendário do DAS.",
+ "Para acertar a declaração: a aba Resumo DASN já entrega os números prontos.",
+ "Para organizar as contas: lançamentos, despesas e lucro de verdade numa planilha só."
+];
+
+const app = document.getElementById("app"), prog = document.getElementById("prog"), etapa = document.getElementById("etapa");
+let passo = -1; const resp = {};
+const totalQ = PERGUNTAS.filter(p=>!p.info).length;
+const utm = location.search || "";
+const linkCheckout = CHECKOUT + utm;
+
+function tagMedia(){
+  const o = opSel("media"); if(!o) return "";
+  if(o.v===null) return `<span class="tag rk">Você ainda não sabe a sua média, e esse é o primeiro risco.</span>`;
+  const ano = o.v*12;
+  if(ano<=81000) return `<span class="tag ok">Pela sua média: cerca de ${brl(ano)} por ano, dentro do teto.</span>`;
+  if(ano<=110000) return `<span class="tag at">Pela sua média: cerca de ${brl(ano)} por ano, acima do teto de 2026 e dentro do teto de 2027.</span>`;
+  return `<span class="tag rk">Pela sua média: cerca de ${brl(ano)} por ano, acima até do teto de 2027.</span>`;
+}
+const brl = n => "R$ " + Math.round(n).toLocaleString("pt-BR");
+const opSel = id => { const p = PERGUNTAS.find(x=>x.id===id); return p && resp[id]!=null ? p.ops[resp[id]] : null; };
+
+function progresso(){
+  const feitas = PERGUNTAS.slice(0, Math.max(passo,0)).filter(p=>!p.info).length;
+  prog.style.width = (passo<0?0: passo>=PERGUNTAS.length?100: Math.round(feitas/totalQ*100)) + "%";
+  const p = PERGUNTAS[passo];
+  etapa.textContent = passo<0||passo>=PERGUNTAS.length ? "" : p.info ? "Você sabia?" : `Pergunta ${feitas+1} de ${totalQ}`;
+}
+
+function render(){
+  progresso(); window.scrollTo({top:0,behavior:"smooth"});
+  if(passo<0) return inicio();
+  if(passo>=PERGUNTAS.length) return analisando();
+  const p = PERGUNTAS[passo];
+  if(p.info){
+    const i = INFOS[p.info];
+    app.innerHTML = `<div class="tela on"><div class="info"><div class="bloco">Você sabia?</div><h2>${i.titulo}</h2>${i.html()}
+      <button class="btn" onclick="ir(1)">Continuar</button></div><button class="voltar" onclick="ir(-1)">← Voltar</button></div>`;
+    return;
+  }
+  const L = "ABCDEF";
+  app.innerHTML = `<div class="tela on"><div class="card"><div class="bloco">${p.bloco}</div><h2>${p.q}</h2>${p.sub?`<p class="sub">${p.sub}</p>`:""}
+    <div class="ops">${p.ops.map((o,k)=>`<button class="op${resp[p.id]===k?" sel":""}" onclick="escolher('${p.id}',${k},this)"><span class="l">${L[k]}</span>${o.t}</button>`).join("")}</div></div>
+    <button class="voltar" onclick="ir(-1)">← Voltar</button></div>`;
+}
+
+function inicio(){
+  app.innerHTML = `<div class="tela on"><div class="card">
+    <div class="bloco">Teste grátis · 3 minutos</div>
+    <h1>Seu MEI está pronto para a nova lei de 2027?</h1>
+    <p class="sub" style="font-size:17px">Responda ${totalQ} perguntas rápidas e receba um diagnóstico com os riscos do seu MEI em três áreas: <b>teto</b>, <b>dívidas</b> e <b>declaração</b>.</p>
+    <div class="hero-ic"><span class="pill">📊 Teto de R$ 110 mil</span><span class="pill">🧾 Perdão das dívidas</span><span class="pill">📅 Declaração anual</span></div>
+    <button class="btn" onclick="ir(1)">Começar o diagnóstico</button>
+    <p class="sub" style="text-align:center;margin:12px 0 0;font-size:13px">Não pedimos nome, e-mail nem CNPJ. As respostas ficam só no seu aparelho.</p>
+  </div></div>`;
+}
+
+function escolher(id,k,el){
+  resp[id]=k; el.parentNode.querySelectorAll(".op").forEach(b=>b.classList.remove("sel")); el.classList.add("sel");
+  setTimeout(()=>ir(1), 260);
+}
+function ir(d){ passo = Math.max(-1, Math.min(PERGUNTAS.length, passo+d)); render(); }
+
+function analisando(){
+  const itens = ["Calculando a sua posição no teto","Verificando as dívidas e o perdão","Checando prazos e declaração","Montando o seu plano para 2027"];
+  app.innerHTML = `<div class="tela on"><div class="card anal"><div class="spin"></div><h2>Analisando as suas respostas…</h2>
+    <ul class="passos">${itens.map(t=>`<li>${t}</li>`).join("")}</ul></div></div>`;
+  const lis = app.querySelectorAll(".passos li");
+  lis.forEach((li,i)=>setTimeout(()=>li.classList.add("f"), 650*(i+1)));
+  setTimeout(resultado, 650*itens.length + 600);
+}
+
+function calcular(){
+  const soma={teto:0,dividas:0,obrig:0}, max={teto:0,dividas:0,obrig:0};
+  PERGUNTAS.forEach(p=>{ if(!p.area) return; max[p.area]+=2; const o=opSel(p.id); if(o) soma[p.area]+=o.r; });
+  const nota={}; for(const a in soma) nota[a]=Math.round(100 - soma[a]/max[a]*100);
+  const geral = Math.round((nota.teto+nota.dividas+nota.obrig)/3);
+  return {nota, geral};
+}
+
+function resultado(){
+  const {nota, geral} = calcular();
+  const nivel = geral>=75 ? {c:"var(--ok)",t:"Seu MEI está bem encaminhado",s:"Você está à frente da maioria. Ainda há pontos para deixar 2027 redondo:"}
+              : geral>=45 ? {c:"var(--at)",t:"Atenção: alguns pontos podem custar caro",s:"Nada de pânico, mas estes pontos precisam de cuidado antes de janeiro:"}
+              : {c:"var(--rk)",t:"Alerta: seu MEI corre risco em 2027",s:"Estes pontos podem gerar multa, tirar você do MEI ou fazer você perder o perdão:"};
+  const cor = n => n>=75?"var(--ok)":n>=45?"var(--at)":"var(--rk)";
+
+  const lista=[]; PERGUNTAS.forEach(p=>{ const o=opSel(p.id); if(!o||!o.r||!ALERTAS[p.id]||!ALERTAS[p.id][o.r]) return; lista.push({r:o.r,a:ALERTAS[p.id][o.r]}); });
+  lista.sort((a,b)=>b.r-a.r);
+  const alertasHtml = lista.length ? lista.slice(0,6).map(x=>`<li class="${x.r===2?"rk":""}"><b>${x.a[0]}</b><small>${x.a[1]}</small></li>`).join("")
+                                    : `<li class="ok"><b>Nenhum ponto crítico. Parabéns!</b><small>Use a planilha para continuar no controle em 2027.</small></li>`;
+
+  const m = opSel("media"); let proj="";
+  if(m && m.v){ const a=m.v*12, cabe=110000-a;
+    proj = `<div class="proj">📈 <b>Sua projeção:</b> mantendo a média, você fatura cerca de <b>${brl(a)}</b> em um ano. ${cabe>=0?`Em 2027 ainda caberiam <b>${brl(cabe)}</b> no teto.`:`Isso passa <b>${brl(-cabe)}</b> do teto de 2027.`}</div>`; }
+
+  const R=62, C=2*Math.PI*R, medo = resp.medo!=null ? OFERTA_MEDO[resp.medo] : OFERTA_MEDO[3];
+  const texto = encodeURIComponent("Fiz o Diagnóstico MEI 2027 e tirei "+geral+"/100. Faz o seu, é grátis e leva 3 minutos: "+location.href.split("?")[0]);
+
+  app.innerHTML = `<div class="tela on">
+   <div class="card res-top"><div class="bloco">Seu diagnóstico</div>
+    <div class="anel"><svg width="150" height="150"><circle cx="75" cy="75" r="${R}" stroke="#EEF2F7" stroke-width="14" fill="none"/>
+      <circle id="arco" cx="75" cy="75" r="${R}" stroke="${nivel.c}" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="transition:stroke-dashoffset 1.2s"/></svg>
+      <div class="v">${geral}<small>de 100</small></div></div>
+    <h2>${nivel.t}</h2>
+    <div class="areas" style="text-align:left">${Object.keys(AREAS).map(a=>`<div class="area"><div class="t"><span>${AREAS[a]}</span><span style="color:${cor(nota[a])}">${nota[a]}/100</span></div><div class="b"><i data-w="${nota[a]}" style="background:${cor(nota[a])}"></i></div></div>`).join("")}</div>
+    ${proj}
+   </div>
+
+   <div class="card" style="margin-top:16px"><h2 style="font-size:20px">O que pede a sua atenção</h2><p class="sub" style="margin:0">${nivel.s}</p>
+    <ul class="alertas">${alertasHtml}</ul></div>
+
+   <div class="oferta"><div class="bloco" style="color:var(--ceu)">Seu plano para 2027</div>
+    <h2>Resolva tudo isso com o Kit MEI 2027</h2>
+    <p>${medo}</p>
+    <img src="../img/mockup-kit.png" alt="Kit MEI 2027: guia, planilha e bônus">
+    <ul><li><b>Guia MEI 2027</b>: a nova lei explicada com desenhos</li><li><b>Planilha</b>: teto, lucro, DAS e declaração calculados sozinhos</li><li><b>4 bônus</b>: checklist, calendário, recibo e prompts de IA</li><li><b>Atualizações grátis</b> quando a regulamentação sair</li></ul>
+    <div class="de">Só os bônus somam R$ 97</div>
+    <div class="preco"><small>R$ </small>27</div>
+    <div class="mini" style="margin:0 0 16px">à vista no Pix ou parcelado no cartão · garantia de 7 dias</div>
+    <a class="btn" href="${linkCheckout}">Quero o meu Kit por R$ 27</a>
+    <div class="mini">🔒 Compra segura pela Kiwify</div>
+   </div>
+
+   <div class="acoes">
+    <a class="btn sec" href="${PAGINA}${utm}">Ver tudo o que vem no kit</a>
+    <a class="btn sec" href="https://wa.me/?text=${texto}" target="_blank" rel="noopener">Compartilhar o teste no WhatsApp</a>
+    <button class="voltar" style="text-align:center" onclick="refazer()">↺ Refazer o diagnóstico</button>
+   </div>
+   <p class="aviso">Diagnóstico educativo, com base nas suas respostas. Não substitui a orientação de um contador. Produto independente, sem vínculo com o Governo Federal, a Receita Federal ou o Sebrae.</p>
+  </div>`;
+  requestAnimationFrame(()=>setTimeout(()=>{
+    document.getElementById("arco").style.strokeDashoffset = C*(1-geral/100);
+    app.querySelectorAll(".area i").forEach(i=>i.style.width=i.dataset.w+"%");
+  },80));
+  prog.style.width="100%"; etapa.textContent="Resultado";
+}
+function refazer(){ for(const k in resp) delete resp[k]; passo=-1; render(); }
+
+render();
+</script>
+</body></html>
