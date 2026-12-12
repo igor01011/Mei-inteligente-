@@ -58,7 +58,7 @@ h2{font-size:clamp(21px,4.6vw,25px);line-height:1.25;letter-spacing:-.01em;margi
 .areas{display:grid;gap:14px;margin-top:20px}
 .area .t{display:flex;justify-content:space-between;font:600 15px Inter;margin-bottom:6px}
 .area .b{height:10px;background:#EEF2F7;border-radius:10px;overflow:hidden}.area .b i{display:block;height:100%;border-radius:10px;width:0;transition:width 1s}
-.proj{background:var(--cl);border-radius:12px;padding:16px 18px;margin-top:20px;font-size:15px}
+.proj{background:var(--cl);border-radius:12px;padding:16px 18px;margin-top:20px;font-size:15px;text-align:left}
 .proj b{color:var(--nv)}
 .alertas{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
 .alertas li{border-left:4px solid var(--at);background:#FFFBEB;border-radius:8px;padding:12px 14px;font-size:15px}
@@ -75,7 +75,16 @@ h2{font-size:clamp(21px,4.6vw,25px);line-height:1.25;letter-spacing:-.01em;margi
 .mini{font-size:13px;color:#A9B6C8;margin-top:10px}
 .acoes{display:grid;gap:10px;margin-top:16px}
 .aviso{font-size:12px;color:var(--ci);text-align:center;margin-top:24px}
-</style></head><body>
+</style>
+<!-- Meta Pixel: só nomes de etapas e a versão do quiz; nenhuma resposta é enviada -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1156221866781167');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1156221866781167&ev=PageView&noscript=1"></noscript>
+</head><body>
 
 <div class="top"><div class="w">
   <div style="display:flex;justify-content:space-between;align-items:center">
@@ -92,39 +101,52 @@ const PAGINA = "../";
 
 /* Áreas: teto (faturamento e organização), dividas (DAS e perdão), obrig (declaração, lucro, recibo).
    r = pontos de risco da resposta (0 bom · 1 atenção · 2 risco). */
-const PERGUNTAS = [
- {id:"atividade", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Qual é a principal atividade do seu MEI?",
+const BASE = [
+ {id:"atividade", bl:"teto", q:"Qual é a principal atividade do seu MEI?",
   ops:[{t:"Comércio ou indústria (vendo produtos)"},{t:"Prestação de serviços"},{t:"Os dois"},{t:"Transporte de cargas (MEI caminhoneiro)"}]},
- {id:"abertura", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Quando você abriu o seu MEI?",
+ {id:"abertura", bl:"teto", q:"Quando você abriu o seu MEI?",
   ops:[{t:"Antes de 2026",r:0},{t:"Durante 2026",r:1},{t:"Ainda não abri, vou abrir",r:0}], area:"teto"},
- {id:"media", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Em 2026, quanto entrou por mês no seu MEI, em média?",
+ {id:"media", bl:"teto", q:"Em 2026, quanto entrou por mês no seu MEI, em média?",
   sub:"Some tudo o que os clientes pagaram: Pix, cartão, dinheiro e transferência.",
   ops:[{t:"Até R$ 5 mil",r:0,v:4000},{t:"De R$ 5 mil a R$ 6.750",r:0,v:5900},{t:"De R$ 6.750 a R$ 8.100",r:1,v:7400},{t:"De R$ 8.100 a R$ 9.150",r:2,v:8600},{t:"Mais de R$ 9.150",r:2,v:10200},{t:"Não faço ideia",r:2,v:null}], area:"teto"},
- {info:"teto"},
- {id:"anota", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Você anota tudo o que entra no MEI?",
+ {info:"teto",bl:"teto"},
+ {id:"anota", bl:"teto", q:"Você anota tudo o que entra no MEI?",
   ops:[{t:"Sim, anoto toda entrada",r:0},{t:"Às vezes, quando lembro",r:1},{t:"Não, só olho o extrato do banco",r:2}], area:"teto"},
- {id:"conta", bloco:"Bloco 1 de 3 · Seu negócio e o teto", q:"Você usa a mesma conta para o pessoal e para o negócio?",
+ {id:"conta", bl:"teto", q:"Você usa a mesma conta para o pessoal e para o negócio?",
   ops:[{t:"Não, tenho uma conta só do MEI",r:0},{t:"Mais ou menos, às vezes misturo",r:1},{t:"Sim, uso uma conta só para tudo",r:2}], area:"teto"},
- {info:"pix"},
- {id:"das", bloco:"Bloco 2 de 3 · Dívidas e perdão", q:"Hoje você tem algum DAS atrasado?",
+ {info:"pix",bl:"teto"},
+ {id:"das", bl:"dividas", q:"Hoje você tem algum DAS atrasado?",
   ops:[{t:"Não, está tudo em dia",r:0},{t:"Sim, alguns meses",r:1},{t:"Sim, vários meses",r:2},{t:"Não sei dizer",r:2}], area:"dividas"},
- {id:"perdao", bloco:"Bloco 2 de 3 · Dívidas e perdão", q:"Você sabia que a nova lei prevê um perdão das dívidas do MEI?",
+ {id:"perdao", bl:"dividas", q:"Você sabia que a nova lei prevê um perdão das dívidas do MEI?",
   ops:[{t:"Sim, e sei como funciona",r:0},{t:"Ouvi falar, mas não entendi direito",r:1},{t:"Não sabia",r:2}], area:"dividas"},
- {info:"perdao"},
- {id:"das27", bloco:"Bloco 2 de 3 · Dívidas e perdão", q:"Em 2027, você consegue pagar o DAS todo mês até o dia 20?",
+ {info:"perdao",bl:"dividas"},
+ {id:"das27", bl:"dividas", q:"Em 2027, você consegue pagar o DAS todo mês até o dia 20?",
   ops:[{t:"Sim, já tenho isso organizado",r:0},{t:"Vou tentar",r:1},{t:"Costumo esquecer ou atrasar",r:2}], area:"dividas"},
- {id:"dasn", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Você entregou a declaração anual do MEI (DASN) este ano?",
+ {id:"dasn", bl:"obrig", q:"Você entregou a declaração anual do MEI (DASN) este ano?",
   ops:[{t:"Sim, entreguei no prazo",r:0},{t:"Entreguei atrasada",r:1},{t:"Não entreguei",r:2},{t:"Não sei o que é isso",r:2}], area:"obrig"},
- {id:"prazo", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Até quando você precisa entregar a declaração do que faturou em 2026?",
+ {id:"prazo", bl:"obrig", q:"Até quando você precisa entregar a declaração do que faturou em 2026?",
   ops:[{t:"Até 31 de maio de 2027",r:0},{t:"Até 30 de abril de 2027",r:2},{t:"Até 31 de dezembro de 2026",r:2},{t:"Não sei",r:2}], area:"obrig"},
- {info:"dasn"},
- {id:"lucro", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Você sabe quanto sobra de lucro no fim do mês?",
+ {info:"dasn",bl:"obrig"},
+ {id:"lucro", bl:"obrig", q:"Você sabe quanto sobra de lucro no fim do mês?",
   ops:[{t:"Sei exatamente",r:0},{t:"Tenho uma ideia",r:1},{t:"Não sei, o dinheiro some",r:2}], area:"obrig"},
- {id:"recibo", bloco:"Bloco 3 de 3 · Declaração e lucro", q:"Você dá nota ou recibo para os seus clientes?",
+ {id:"recibo", bl:"obrig", q:"Você dá nota ou recibo para os seus clientes?",
   ops:[{t:"Sempre",r:0},{t:"Só quando o cliente pede",r:1},{t:"Nunca",r:2}], area:"obrig"},
- {id:"medo", bloco:"Última pergunta", q:"Qual é a sua maior preocupação com o MEI em 2027?",
+ {id:"medo", bl:"fim", q:"Qual é a sua maior preocupação com o MEI em 2027?",
   ops:[{t:"Passar do teto e deixar de ser MEI"},{t:"Resolver as dívidas e não perder o perdão"},{t:"Errar na declaração anual"},{t:"Organizar as contas e saber o meu lucro"}]}
 ];
+
+const TEMA = new URLSearchParams(location.search).get("tema")==="perdao" ? "perdao" : "geral";
+const ORDEM_BLOCOS = TEMA==="perdao" ? ["dividas","teto","obrig"] : ["teto","dividas","obrig"];
+const NOMES_BLOCOS = {teto:"Seu negócio e o teto", dividas:"Dívidas e perdão", obrig:"Declaração e lucro"};
+const PERGUNTAS = ORDEM_BLOCOS.flatMap(b=>BASE.filter(p=>p.bl===b)).concat(BASE.filter(p=>p.bl==="fim"));
+const blocoLabel = p => p.bl==="fim" ? "Última pergunta" : `Bloco ${ORDEM_BLOCOS.indexOf(p.bl)+1} de 3 · ${NOMES_BLOCOS[p.bl]}`;
+
+/* Pixel: envia só o nome da etapa e a versão do quiz (nunca as respostas). */
+const enviados = new Set();
+function px(ev, padrao, uma=true){
+  if(uma && enviados.has(ev)) return; enviados.add(ev);
+  try{ if(window.fbq){ const d={versao_quiz:TEMA}; padrao ? fbq("track",ev,d) : fbq("trackCustom",ev,d); } }catch(e){}
+}
 
 const INFOS = {
  teto:{titulo:"O teto do MEI subiu", html:()=>`<div class="num">R$ 110 mil</div><p>é o novo limite de faturamento do MEI em 2027, cerca de <b>R$ 9.166 por mês</b>. Em 2026 o limite ainda é de <b>R$ 81 mil</b> (R$ 6.750 por mês), e em 2028 sobe para R$ 140 mil.</p>${tagMedia()}`},
@@ -191,24 +213,36 @@ function render(){
     return;
   }
   const L = "ABCDEF";
-  app.innerHTML = `<div class="tela on"><div class="card"><div class="bloco">${p.bloco}</div><h2>${p.q}</h2>${p.sub?`<p class="sub">${p.sub}</p>`:""}
+  app.innerHTML = `<div class="tela on"><div class="card"><div class="bloco">${blocoLabel(p)}</div><h2>${p.q}</h2>${p.sub?`<p class="sub">${p.sub}</p>`:""}
     <div class="ops">${p.ops.map((o,k)=>`<button class="op${resp[p.id]===k?" sel":""}" onclick="escolher('${p.id}',${k},this)"><span class="l">${L[k]}</span>${o.t}</button>`).join("")}</div></div>
     <button class="voltar" onclick="ir(-1)">← Voltar</button></div>`;
 }
 
 function inicio(){
+  const T = TEMA==="perdao" ? {
+      h:"Seu MEI pode ter as dívidas perdoadas em 2027?",
+      p:`A nova lei prevê o perdão das dívidas federais do MEI, mas com condição. Responda ${totalQ} perguntas rápidas e veja como o seu MEI está em relação ao <b>perdão</b>, ao <b>teto</b> e à <b>declaração</b>.`,
+      pills:["🧾 Perdão das dívidas","📅 DAS em dia","📊 Teto de R$ 110 mil"]
+    } : {
+      h:"Seu MEI está pronto para a nova lei de 2027?",
+      p:`Responda ${totalQ} perguntas rápidas e receba um diagnóstico com os riscos do seu MEI em três áreas: <b>teto</b>, <b>dívidas</b> e <b>declaração</b>.`,
+      pills:["📊 Teto de R$ 110 mil","🧾 Perdão das dívidas","📅 Declaração anual"]
+    };
   app.innerHTML = `<div class="tela on"><div class="card">
     <div class="bloco">Teste grátis · 3 minutos</div>
-    <h1>Seu MEI está pronto para a nova lei de 2027?</h1>
-    <p class="sub" style="font-size:17px">Responda ${totalQ} perguntas rápidas e receba um diagnóstico com os riscos do seu MEI em três áreas: <b>teto</b>, <b>dívidas</b> e <b>declaração</b>.</p>
-    <div class="hero-ic"><span class="pill">📊 Teto de R$ 110 mil</span><span class="pill">🧾 Perdão das dívidas</span><span class="pill">📅 Declaração anual</span></div>
-    <button class="btn" onclick="ir(1)">Começar o diagnóstico</button>
+    <h1>${T.h}</h1>
+    <p class="sub" style="font-size:17px">${T.p}</p>
+    <div class="hero-ic">${T.pills.map(t=>`<span class="pill">${t}</span>`).join("")}</div>
+    <button class="btn" onclick="px('QuizInicio');ir(1)">Começar o diagnóstico</button>
     <p class="sub" style="text-align:center;margin:12px 0 0;font-size:13px">Não pedimos nome, e-mail nem CNPJ. As respostas ficam só no seu aparelho.</p>
   </div></div>`;
 }
 
 function escolher(id,k,el){
-  resp[id]=k; el.parentNode.querySelectorAll(".op").forEach(b=>b.classList.remove("sel")); el.classList.add("sel");
+  resp[id]=k;
+  const n = PERGUNTAS.filter(p=>!p.info).findIndex(p=>p.id===id)+1;
+  px("QuizPergunta"+String(n).padStart(2,"0"));
+  if(n===Math.ceil(totalQ/2)) px("QuizMetade"); el.parentNode.querySelectorAll(".op").forEach(b=>b.classList.remove("sel")); el.classList.add("sel");
   setTimeout(()=>ir(1), 260);
 }
 function ir(d){ passo = Math.max(-1, Math.min(PERGUNTAS.length, passo+d)); render(); }
@@ -232,6 +266,7 @@ function calcular(){
 
 function resultado(){
   const {nota, geral} = calcular();
+  px("Lead", true); px("QuizCompleto");
   const nivel = geral>=75 ? {c:"var(--ok)",t:"Seu MEI está bem encaminhado",s:"Você está à frente da maioria. Ainda há pontos para deixar 2027 redondo:"}
               : geral>=45 ? {c:"var(--at)",t:"Atenção: alguns pontos podem custar caro",s:"Nada de pânico, mas estes pontos precisam de cuidado antes de janeiro:"}
               : {c:"var(--rk)",t:"Alerta: seu MEI corre risco em 2027",s:"Estes pontos podem gerar multa, tirar você do MEI ou fazer você perder o perdão:"};
@@ -246,8 +281,17 @@ function resultado(){
   if(m && m.v){ const a=m.v*12, cabe=110000-a;
     proj = `<div class="proj">📈 <b>Sua projeção:</b> mantendo a média, você fatura cerca de <b>${brl(a)}</b> em um ano. ${cabe>=0?`Em 2027 ainda caberiam <b>${brl(cabe)}</b> no teto.`:`Isso passa <b>${brl(-cabe)}</b> do teto de 2027.`}</div>`; }
 
+  const dv = resp.das, d27 = resp.das27; let perdaoBox="";
+  if(dv!=null){
+    const txt = dv===0
+      ? "Você não tem DAS atrasado, então o perdão não deve fazer diferença para você. Mesmo assim, o DAS de 2027 precisa ficar em dia."
+      : d27===0
+        ? "Você tem débitos que podem entrar no perdão (dívidas federais do MEI até 13/10/2026) e já se organizou para pagar o DAS de 2027 em dia, que é a condição."
+        : "Você tem débitos que podem entrar no perdão, mas atrasar o DAS de 2027 pode fazer você perder esse benefício.";
+    perdaoBox = `<div class="proj" style="background:${dv===0||d27===0?"#F0FDF4":"#FEF2F2"}">🧾 <b>Seu perdão:</b> ${txt}${dv!==0?' <span style="color:var(--ci);font-size:13px">⚠️ A forma de adesão ainda depende de regulamentação.</span>':""}</div>`;
+  }
   const R=62, C=2*Math.PI*R, medo = resp.medo!=null ? OFERTA_MEDO[resp.medo] : OFERTA_MEDO[3];
-  const texto = encodeURIComponent("Fiz o Diagnóstico MEI 2027 e tirei "+geral+"/100. Faz o seu, é grátis e leva 3 minutos: "+location.href.split("?")[0]);
+  const texto = encodeURIComponent("Fiz o Diagnóstico MEI 2027 e tirei "+geral+"/100. Faz o seu, é grátis e leva 3 minutos: "+location.href.split("?")[0]+(TEMA==="perdao"?"?tema=perdao":""));
 
   app.innerHTML = `<div class="tela on">
    <div class="card res-top"><div class="bloco">Seu diagnóstico</div>
@@ -256,7 +300,7 @@ function resultado(){
       <div class="v">${geral}<small>de 100</small></div></div>
     <h2>${nivel.t}</h2>
     <div class="areas" style="text-align:left">${Object.keys(AREAS).map(a=>`<div class="area"><div class="t"><span>${AREAS[a]}</span><span style="color:${cor(nota[a])}">${nota[a]}/100</span></div><div class="b"><i data-w="${nota[a]}" style="background:${cor(nota[a])}"></i></div></div>`).join("")}</div>
-    ${proj}
+    ${TEMA==="perdao" ? perdaoBox+proj : proj+perdaoBox}
    </div>
 
    <div class="card" style="margin-top:16px"><h2 style="font-size:20px">O que pede a sua atenção</h2><p class="sub" style="margin:0">${nivel.s}</p>
@@ -270,16 +314,16 @@ function resultado(){
     <div class="de">Só os bônus somam R$ 97</div>
     <div class="preco"><small>R$ </small>27</div>
     <div class="mini" style="margin:0 0 16px">à vista no Pix ou parcelado no cartão · garantia de 7 dias</div>
-    <a class="btn" href="${linkCheckout}">Quero o meu Kit por R$ 27</a>
+    <a class="btn" href="${linkCheckout}" onclick="px('CliqueComprar',false,false)">Quero o meu Kit por R$ 27</a>
     <div class="mini">🔒 Compra segura pela Kiwify</div>
    </div>
 
    <div class="acoes">
-    <a class="btn sec" href="${PAGINA}${utm}">Ver tudo o que vem no kit</a>
-    <a class="btn sec" href="https://wa.me/?text=${texto}" target="_blank" rel="noopener">Compartilhar o teste no WhatsApp</a>
+    <a class="btn sec" href="${PAGINA}${utm}" onclick="px('VerPagina',false,false)">Ver tudo o que vem no kit</a>
+    <a class="btn sec" href="https://wa.me/?text=${texto}" target="_blank" rel="noopener" onclick="px('Compartilhou',false,false)">Compartilhar o teste no WhatsApp</a>
     <button class="voltar" style="text-align:center" onclick="refazer()">↺ Refazer o diagnóstico</button>
    </div>
-   <p class="aviso">Diagnóstico educativo, com base nas suas respostas. Não substitui a orientação de um contador. Produto independente, sem vínculo com o Governo Federal, a Receita Federal ou o Sebrae.</p>
+   <p class="aviso">Diagnóstico educativo, com base nas suas respostas. Não substitui a orientação de um contador. Usamos o pixel da Meta para medir os anúncios (as suas respostas não são enviadas). Produto independente, sem vínculo com o Governo Federal, a Receita Federal ou o Sebrae.</p>
   </div>`;
   requestAnimationFrame(()=>setTimeout(()=>{
     document.getElementById("arco").style.strokeDashoffset = C*(1-geral/100);

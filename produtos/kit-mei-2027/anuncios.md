@@ -76,6 +76,16 @@ O quiz repassa os UTMs do anúncio para o checkout. Use `?utm_source=fb&utm_camp
 - **Gancho:** "Quanto ainda cabe no teto do seu MEI em 2027? Descubra em 3 minutos."
 - **Texto:** Diga quanto entra por mês e o diagnóstico calcula a sua projeção para o ano, quanto ainda cabe no teto e os riscos do seu MEI. Grátis e sem cadastro.
 
+### Q4 · Perdão (versão do quiz focada no perdão)
+- **Link:** `https://kit-mei-2027-sgt2.netlify.app/quiz/?tema=perdao&utm_source=fb&utm_campaign=quiz-perdao`
+- **Gancho:** "Seu MEI pode ter as dívidas perdoadas em 2027? Faça o teste grátis."
+- **Texto:** A nova lei prevê o perdão das dívidas federais do MEI, mas só para quem cumprir a condição. Em 3 minutos você vê como está o seu MEI em relação ao perdão, ao teto e à declaração. Sem cadastro e sem CNPJ.
+- **Não usar:** "seu MEI está em risco", "seu CNPJ vai ser cancelado" (tom de golpe; ver `espionagem/2026-12-12-quiz-mei.md`).
+
+### Eventos do pixel no quiz (para criar conversões personalizadas)
+`QuizInicio` → `QuizPergunta01`…`QuizPergunta13` → `QuizMetade` → `Lead` (padrão) e `QuizCompleto` → `CliqueComprar` / `VerPagina` / `Compartilhou`.
+Todos levam `versao_quiz` = `geral` ou `perdao`. Nenhuma resposta é enviada.
+
 ---
 
 ## Roteiro de vídeo de 15 s (base para A1, A2 e A5)
