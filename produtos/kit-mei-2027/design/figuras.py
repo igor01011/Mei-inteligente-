@@ -1,6 +1,6 @@
 """Ilustrações em SVG do Kit MEI 2027 (usadas no guia, na página e nas artes)."""
-V="#1F7A4D"; VE="#0F3D2A"; VC="#E8F5EE"; A="#F5B700"; AC="#FFF4D1"; R="#C0392B"; RC="#FDECEA"; C="#5B6661"; T="#1C2421"
-FT="font-family:Poppins,Inter,sans-serif"
+V="#1E4FD8"; VE="#0B1F3A"; VC="#EAF0FD"; A="#38BDF8"; AC="#FFF7E6"; R="#C0392B"; RC="#FDECEA"; C="#5B6676"; T="#1A2433"
+FT="font-family:Inter,sans-serif"
 
 def teto():
     bars=[("2026",81,"R$ 81 mil",C),("2027",110,"R$ 110 mil",V),("2028",140,"R$ 140 mil",VE)]
@@ -17,7 +17,7 @@ def proporcional():
     meses="JFMAMJJASOND"; out=[]
     for i,m in enumerate(meses):
         on=i>=3; x=20+i*44
-        out.append(f'<rect x="{x}" y="40" width="38" height="56" rx="8" fill="{V if on else "#E3E8E5"}"/>')
+        out.append(f'<rect x="{x}" y="40" width="38" height="56" rx="8" fill="{V if on else "#E5E9F0"}"/>')
         out.append(f'<text x="{x+19}" y="76" text-anchor="middle" style="{FT};font-weight:700;font-size:18px" fill="{"#fff" if on else C}">{m}</text>')
     out.append(f'<text x="20" y="26" style="{FT};font-weight:600;font-size:15px" fill="{C}">Abriu em abril → 9 meses de atividade</text>')
     out.append(f'<text x="20" y="132" style="{FT};font-weight:700;font-size:20px" fill="{T}">R$ 110.000 ÷ 12 × 9 = <tspan fill="{V}">R$ 82.500</tspan></text>')
@@ -73,7 +73,7 @@ def das():
 
 def linha_ano():
     marcos=[("JAN","DAS + conferir perdão",V),("MAI","DASN até 31/05",R),("JUL","Último DAS citado p/ perdão",VE),("OUT","Perto de 80%? Contador",A),("DEZ","Planejar 2028",V)]
-    o=[f'<line x1="40" y1="70" x2="520" y2="70" stroke="#C9D3CE" stroke-width="6" stroke-linecap="round"/>']
+    o=[f'<line x1="40" y1="70" x2="520" y2="70" stroke="#CBD5E1" stroke-width="6" stroke-linecap="round"/>']
     for i,(m,t,cor) in enumerate(marcos):
         x=40+i*120
         o.append(f'<circle cx="{x}" cy="70" r="20" fill="{cor}"/><text x="{x}" y="76" text-anchor="middle" style="{FT};font-weight:800;font-size:12px" fill="#fff">{m}</text>')

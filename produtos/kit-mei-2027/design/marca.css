@@ -1,10 +1,10 @@
 /* Identidade visual do Kit MEI 2027 */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap');
 :root{
-  --verde:#1F7A4D; --verde-esc:#0F3D2A; --verde-claro:#E8F5EE;
-  --amarelo:#F5B700; --amarelo-claro:#FFF4D1; --creme:#FFFBF2;
-  --texto:#1C2421; --cinza:#5B6661; --linha:#DDE5E0;
-  --vermelho:#C0392B; --vermelho-claro:#FDECEA;
-  --titulo:'Poppins','Inter',system-ui,sans-serif;
+  --verde:#1E4FD8; --verde-esc:#0B1F3A; --verde-claro:#EAF0FD;
+  --amarelo:#38BDF8; --amarelo-claro:#FFF7E6; --creme:#F6F8FB;
+  --texto:#1A2433; --cinza:#5B6676; --linha:#E2E8F0;
+  --vermelho:#C0392B; --alerta:#F59E0B; --alerta-esc:#92400E; --azul-vivo:#2563EB; --vermelho-claro:#FDECEA;
+  --titulo:'Inter',system-ui,sans-serif;
   --corpo:'Inter',system-ui,sans-serif;
 }

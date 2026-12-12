@@ -20,6 +20,22 @@
   (`design/dados-exemplo.json`): as transferências pessoais ficaram fora do faturamento,
   como deveriam.
 
+## Identidade visual (atualizada)
+
+Paleta trocada de verde/amarelo para uma linha **corporativa**:
+
+| Uso | Cor |
+|---|---|
+| Fundo de capas, títulos, cabeçalhos | Azul-marinho `#0B1F3A` |
+| Cor principal / gráficos | Azul `#1E4FD8` |
+| Botões (CTA) | Azul vivo `#2563EB` |
+| Destaque | Azul-céu `#38BDF8` |
+| Fundos claros | `#EAF0FD` / `#F6F8FB` |
+| Alertas ("Em aberto") | Âmbar `#F59E0B` |
+
+Fonte única: **Inter**. Tudo foi regenerado com as novas cores: guia e bônus em PDF, capas, mockup, criativos a1–a6 e stories, painel da planilha, planilha (`design/gerar_planilha.py`) e página de vendas.
+Para mudar a paleta de novo, edite `design/marca.css`, `design/figuras.py` e as constantes de cor em `design/gerar_planilha.py`, e rode os scripts `build_*.py` de novo.
+
 ## O que foi criado
 
 | Arquivo | O que é |
