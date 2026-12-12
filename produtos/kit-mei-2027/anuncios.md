@@ -97,6 +97,13 @@ O quiz repassa os UTMs do anúncio para o checkout. Use `?utm_source=fb&utm_camp
   - Q4 · Perdão — 52590694305480 (idem, `stories-sq4.png`)
 - Status: **publicada em 12/12/2026**, campanha e 4 anúncios ativos (entraram em processamento/revisão da Meta).
 
+### Públicos de remarketing do quiz (pixel, 30 dias)
+- **Quiz · Completou** (52590694667280): `QuizCompleto`.
+- **Quiz · Clicou comprar e não comprou** (52590694667680): `CliqueComprar` menos `Purchase`.
+- **Quiz · Começou e não terminou** (52590694668680): `QuizInicio` menos `QuizCompleto`.
+- Enchem sozinhos com os eventos do pixel. Para remarketing, o público precisa de umas 100 pessoas, e a Meta pode recusar públicos muito pequenos.
+- Conversões personalizadas `QuizCompleto` e `CliqueComprar`: criar à mão no Gerenciador de Eventos (a conexão não tem essa ferramenta).
+
 ### Eventos do pixel no quiz (para criar conversões personalizadas)
 `QuizInicio` → `QuizPergunta01`…`QuizPergunta13` → `QuizMetade` → `Lead` (padrão) e `QuizCompleto` → `CliqueComprar` / `VerPagina` / `Compartilhou`.
 Todos levam `versao_quiz` = `geral` ou `perdao`. Nenhuma resposta é enviada.
