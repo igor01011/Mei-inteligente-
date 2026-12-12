@@ -88,12 +88,14 @@ O quiz repassa os UTMs do anúncio para o checkout. Use `?utm_source=fb&utm_camp
 ### No Gerenciador de Anúncios (Meta)
 - Conta **MEI** (1138060991950896) · Página **Mei Inteligente** · Instagram **@mei.inteligente_** · pixel 1156221866781167.
 - Campanha **Quiz Diagnóstico MEI 2027 · Leads** (rascunho, 52590694189280): objetivo Leads, otimizando o evento `Lead` do pixel (fim do quiz).
-- Criativos prontos (botão "Saiba mais", cada link com `utm_content`):
-  - Q1 · 2266324211434694
-  - Q2 (feed + stories) · 2694033234401479
-  - Q3 · 1106832492367406
-  - Q4 perdão (feed + stories) · 2841661956230130
-- Falta: orçamento, conjunto de anúncios (Brasil, público amplo) e publicação.
+- Orçamento: **R$ 30/dia** na campanha (Advantage+ budget), menor custo, sem limite de lance.
+- Conjunto **Brasil · amplo · conversão Lead (fim do quiz)** (52590694266480): Brasil, 18+, público Advantage+, posicionamentos automáticos, atribuição 7 dias clique / 1 dia visualização.
+- Anúncios (botão "Saiba mais", cada link com `utm_content`):
+  - Q1 · Teste — 52590694285880
+  - Q2 · Nota — 52590694301480 (imagem 4:5; a vertical `stories-sq2.png` já está na conta, mas não entrou: a conexão recusou imagem diferente por posicionamento)
+  - Q3 · Projeção do teto — 52590694286280
+  - Q4 · Perdão — 52590694305480 (idem, `stories-sq4.png`)
+- Status: **rascunho não publicado** no Gerenciador (não veicula, não gasta). Publicar depois da revisão.
 
 ### Eventos do pixel no quiz (para criar conversões personalizadas)
 `QuizInicio` → `QuizPergunta01`…`QuizPergunta13` → `QuizMetade` → `Lead` (padrão) e `QuizCompleto` → `CliqueComprar` / `VerPagina` / `Compartilhou`.
