@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anúncios do Kit MEI</title>
+<meta name="claude:search" content="Plano de anúncios no Facebook e Instagram (Meta Ads) para o e-book Kit MEI Organizado. Traz o cálculo do custo máximo por venda, a estrutura da campanha, três anúncios prontos com ganchos, textos para copiar e roteiros de vídeo, e as regras para pausar ou escalar. Página de trabalho em verde-petróleo e laranja com botões de copiar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a media plan to execute in Meta Ads Manager, exact and calm
+   IDEA the Ads Manager tree (campaign > ad sets > ads) drawn as the plan's spine, with each ad as a ready-to-paste card
+   PICTURE a break-even meter: cost per sale against the R$ 22 line, with the target zone marked
+   COLOUR white ground, deep teal from the sales page, mint panels, orange only for the money line and copy buttons
+   TYPE Source Serif 4 headings + Figtree text, same as the sales page
+   LAYOUT laptop: finding and figures left, meter right; then tree, three ad cards, rules table; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a19);--ink:light-dark(#0f2321,#e8f2f0);--soft:light-dark(#4a5f5c,#a9c1bd);--teal:light-dark(#0b5d56,#7fd3c6);--tealbg:light-dark(#0b5d56,#0f4a45);--mint:light-dark(#e3f4ef,#142b29);--line:light-dark(#cfe5df,#24403d);--coin:#f6a623;--coin-ink:#3a2500;--red:light-dark(#b3261e,#ff8a80);--ok:light-dark(#0b7a4b,#6fdca5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.2vw,46px);margin-bottom:14px}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{font-size:18px;color:var(--soft);max-width:68ch}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.toc a{border:1px solid var(--line);border-radius:99px;padding:6px 14px;text-decoration:none;color:inherit;font-weight:600;font-size:15px}
+@media(min-width:900px){.toc{position:sticky;top:0}}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.fg{background:var(--mint);border-radius:16px;padding:14px 16px}
+.fg b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.1;white-space:nowrap}
+.fg span{font-size:14px;color:var(--soft)}
+.meter{border:1px solid var(--line);border-radius:20px;padding:22px}
+.meter h3{font-size:19px}
+.mrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;margin:12px 0}
+.mrow .lab{font-size:14px;color:var(--soft)}
+.mrow .val{font-weight:700;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+.track{position:relative;height:26px;background:var(--mint);border-radius:8px;overflow:visible}
+.fill{height:100%;border-radius:8px}
+.even{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--coin);border-radius:2px}
+.legend{font-size:14px;color:var(--soft);margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.note{font-size:14px;color:var(--soft)}
+.tree{display:grid;gap:14px;margin-top:20px}
+.node{border-radius:16px;padding:16px 18px}
+.camp{background:var(--tealbg);color:#fff}
+.camp p{margin:0;color:#d5ece7}
+.sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative;padding-top:14px;border-top:3px solid var(--tealbg)}
+.set{background:var(--mint);border:1px solid var(--line)}
+.set.later{background:transparent;border:2px dashed var(--line)}
+.set ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+.set .pill{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--bg);border:1px solid var(--line);margin-bottom:6px}
+.ads{display:grid;gap:22px;margin-top:22px}
+.ad{border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.adh{background:var(--mint);padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.adh p{margin:0;color:var(--soft)}
+.adb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
+.col{padding:20px 22px}
+.col+.col{border-left:1px solid var(--line)}
+.k{font-weight:700;color:var(--teal);font-size:15px;margin:14px 0 6px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.k:first-child{margin-top:0}
+.txt{background:var(--mint);border-radius:12px;padding:14px;white-space:pre-wrap;font-size:15px}
+.hooks{margin:0;padding-left:20px}
+.hooks li{margin-bottom:6px}
+.cp{all:unset;cursor:pointer;background:var(--coin);color:var(--coin-ink);font-weight:700;font-size:14px;border-radius:10px;padding:8px 14px;min-height:36px;box-sizing:border-box;display:inline-flex;align-items:center;white-space:nowrap}
+.cp:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600}
+td:first-child{white-space:nowrap;font-weight:600}
+.rules td:nth-child(3){font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:18px}
+.card{border:1px solid var(--line);border-radius:18px;padding:20px}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.check li{display:flex;gap:10px}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:#0b5d56;flex:none}
+.warn{background:#fff3d6;color:#4a3300;border-radius:16px;padding:16px 18px;margin-top:16px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:900px){.top .wrap,.adb,.two{grid-template-columns:minmax(0,1fr)}.col+.col{border-left:0;border-top:1px solid var(--line)}.sets{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.mrow{grid-template-columns:minmax(0,1fr) 5em}.mrow .lab{grid-column:1/-1;margin-bottom:-6px}.mrow .track{grid-column:1}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:600;flex:none;max-width:40%}}
+</style>
+</head>
+<body>
+
+<header class="top band"><div class="wrap">
+  <div>
+    <h1>Cada venda pode custar no máximo R$ 22 em anúncio</h1>
+    <p class="lead">O Kit MEI Organizado a R$ 27 deixa cerca de R$ 22 depois da taxa da Kiwify. A campanha abaixo testa 3 ângulos por 7 dias com R$ 40 por dia e corta cedo o que não vende. A meta é chegar a R$ 14 por venda, o que deixa cerca de 30% de lucro.</p>
+    <div class="figs">
+      <div class="fg"><b>R$ 22</b><span>custo máximo por venda</span></div>
+      <div class="fg"><b>R$ 14</b><span>meta por venda</span></div>
+      <div class="fg"><b>R$ 40/dia</b><span>verba do teste</span></div>
+      <div class="fg"><b>R$ 280</b><span>teste completo de 7 dias</span></div>
+    </div>
+    <nav class="toc" aria-label="Seções"><a href="#estrutura">Estrutura</a><a href="#anuncios">3 anúncios</a><a href="#regras">Regras</a><a href="#antes">Antes de ligar</a><a href="#lucro">Lucro</a></nav>
+  </div>
+  <div class="meter" aria-label="Comparação entre custo por venda estimado e o limite de equilíbrio">
+    <h3>Quanto pode custar cada venda</h3>
+    <div id="bars"></div>
+    <div class="legend"><span><i style="background:var(--coin)"></i>Limite: R$ 22, lucro zero</span><span><i style="background:var(--ok)"></i>Dá lucro</span><span><i style="background:var(--red)"></i>Dá prejuízo</span></div>
+    <p class="note" style="margin-top:10px">Estimativa com anúncio a R$ 20 por mil exibições e 1,5% de cliques: cada visita à página custa cerca de R$ 1,33. Para empatar, cerca de 6 em cada 100 visitantes precisam comprar.</p>
+  </div>
+</div></header>
+
+<section class="band" id="estrutura" style="padding-top:0"><div class="wrap">
+  <h2>Estrutura no Gerenciador de Anúncios</h2>
+  <p class="lead">Uma campanha de vendas e dois conjuntos competindo pela mesma verba. Cada conjunto recebe os 3 anúncios. O terceiro conjunto só entra depois das primeiras mil visitas.</p>
+  <div class="tree">
+    <div class="node camp"><h3>Campanha: Vendas · Kit MEI · Teste 1</h3><p>Objetivo Vendas · Evento de conversão Compra (pixel da Meta integrado à Kiwify) · Orçamento da campanha (Advantage) R$ 40 por dia · Lance: maior volume</p></div>
+    <div class="sets">
+      <div class="node set"><span class="pill">Conjunto A</span><h3>Público amplo</h3><ul><li>Brasil, 25 a 60 anos, todos os gêneros</li><li>Sem interesses: a Meta encontra quem compra</li><li>Posicionamentos Advantage+</li><li>Anúncios 1, 2 e 3</li></ul></div>
+      <div class="node set"><span class="pill">Conjunto B</span><h3>Interesses de MEI</h3><ul><li>Brasil, 25 a 60 anos</li><li>Interesses: Microempreendedor individual, Empreendedorismo, Pequenas empresas, Sebrae (use os que existirem na busca)</li><li>Anúncios 1, 2 e 3</li></ul></div>
+      <div class="node set later"><span class="pill">Conjunto C · depois</span><h3>Remarketing</h3><ul><li>Entra com cerca de 1.000 visitas na página</li><li>Visitou a página nos últimos 14 dias e não comprou</li><li>R$ 10 por dia, anúncio da garantia de 7 dias</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="anuncios" style="background:var(--mint)"><div class="wrap">
+  <h2>Os 3 anúncios</h2>
+  <p class="lead">Um ângulo por anúncio, todos levando para a página de vendas. Grave os vídeos com a tela do celular, sem precisar aparecer. Use o vídeo e a imagem estática no mesmo anúncio (formato flexível) e deixe a Meta escolher.</p>
+  <div class="ads" id="ads"></div>
+</div></section>
+
+<section class="band" id="regras"><div class="wrap">
+  <h2>Quando pausar e quando aumentar</h2>
+  <p class="lead">Decida pelos números, não pelo humor do dia. Nos 3 primeiros dias a Meta ainda está aprendendo, então mexa só no que está claramente ruim.</p>
+  <div class="scroll"><table class="stack rules">
+    <thead><tr><th>Quando</th><th>Sinal</th><th>O que fazer</th></tr></thead>
+    <tbody id="regrasT"></tbody>
+  </table></div>
+  <div class="two">
+    <div class="card"><h3>Onde está o problema</h3><div class="scroll"><table class="stack"><thead><tr><th>Você vê</th><th>Causa provável</th></tr></thead><tbody id="diagT"></tbody></table></div></div>
+    <div class="card"><h3>O que acompanhar todo dia</h3><ul class="hooks"><li>Custo por compra (o número principal)</li><li>CTR do link: cliques no link ÷ impressões</li><li>Custo por visualização da página de destino</li><li>Finalizações de compra iniciadas e compras na Kiwify</li><li>Frequência: quantas vezes a mesma pessoa viu o anúncio</li></ul><p class="note" style="margin-top:10px">Confira as vendas também no painel da Kiwify. O Gerenciador pode contar a mais ou a menos.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="antes" style="padding-top:0"><div class="wrap">
+  <div class="two" style="margin-top:0">
+    <div class="card">
+      <h2>Antes de ligar a campanha</h2>
+      <ul class="check" id="checks"></ul>
+    </div>
+    <div class="card" id="lucro">
+      <h2>Como deixar cada venda mais lucrativa</h2>
+      <p>Com R$ 22 de margem, sobra pouco espaço para o anúncio. Estas três mudanças aumentam o que cada comprador deixa:</p>
+      <ol class="hooks">
+        <li><b>Produto extra no checkout da Kiwify (order bump).</b> Pacote de modelos de recibo, orçamento e combinados por R$ 17. Se 1 em cada 4 compradores levar, a margem média sobe para cerca de R$ 26.</li>
+        <li><b>Oferta depois da compra (upsell).</b> Uma planilha avançada ou um pacote de 30 prompts extras entre R$ 37 e R$ 47.</li>
+        <li><b>Teste de preço.</b> Depois de 20 vendas, teste R$ 37. Se a conversão cair menos de 25%, o lucro por visita aumenta.</li>
+      </ol>
+      <div class="warn"><b>Regras de anúncio da Meta:</b> não escreva frases que apontem uma característica da pessoa, como "Você está endividado?", e não prometa ganhos. Os textos daqui já seguem isso: falam da situação ("cliente pediu desconto"), não da pessoa.</div>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  Valores de custo por mil exibições, cliques e conversão são estimativas para começar e mudam por público e época. Taxa da Kiwify considerada: cerca de 8,99% + R$ 2,49 por venda; confira a sua no painel. Troque as estimativas pelos seus números depois de 3 dias de campanha.
+</div></footer>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const ads = [
+    { n:"Anúncio 1", t:"Cliente pediu desconto", d:"Dor do atendimento. Mostra o kit funcionando numa situação que todo MEI vive.",
+      hooks:["Cliente pediu desconto no WhatsApp? Veja como responder sem perder a venda.","A resposta que mantém seu preço e ainda fecha o pedido.","Pare de dar desconto por medo de perder o cliente."],
+      texto:"Cliente pediu 20% de desconto e você travou na resposta?\n\nCom o Kit MEI Organizado você copia um prompt pronto, cola no ChatGPT (ou na IA que você já usa) e recebe uma resposta educada que mantém o seu preço e oferece uma alternativa.\n\nSão 50 prompts para o dia a dia do MEI:\n✔ responder clientes e cobrar sem constrangimento\n✔ calcular o preço certo do que você vende\n✔ criar posts quando faltar ideia\n+ uma planilha de caixa para ver quanto sobrou no mês.\n\nAcesso imediato. Garantia de 7 dias.\nTeste 3 prompts grátis na página.",
+      curto:"Cliente pediu desconto? Copie o prompt, cole na IA e receba uma resposta que mantém seu preço. 50 prompts + planilha de caixa para MEI. Teste 3 grátis.",
+      titulo:"50 prompts prontos para o seu MEI", desc:"E-book + planilha · R$ 27", cta:"Saiba mais",
+      roteiro:[["0–3 s","Print de mensagem: \"Consegue fazer com 20% de desconto?\"","Cliente pediu desconto. E agora?"],["3–8 s","Abre o ChatGPT e cola o Prompt 01 (acelerado)","Copiei este prompt do kit"],["8–15 s","A resposta aparece; destaque a frase que oferece o tamanho menor","Mantém o preço e oferece outra opção"],["15–20 s","Cola a resposta no WhatsApp e envia","Pronto em 1 minuto"],["20–25 s","Capa do e-book e da planilha","50 prompts + planilha · R$ 27"]],
+      arte:"Fundo verde-petróleo, print da conversa de desconto à esquerda e a resposta pronta à direita. Texto da arte: \"Cliente pediu desconto? Responda em 1 minuto.\" Selo laranja: \"50 prompts + planilha\"." },
+    { n:"Anúncio 2", t:"Não sei se tenho lucro", d:"Dor do dinheiro. Puxa para a planilha e a calculadora de preço.",
+      hooks:["Vendeu o mês todo e não sobrou nada?","Seu MEI dá lucro? Em 10 minutos por dia você descobre.","O erro que faz o dinheiro do MEI sumir: misturar as contas."],
+      texto:"Entra venda todo dia, mas no fim do mês o dinheiro sumiu?\n\nQuase sempre são dois motivos: o dinheiro do negócio misturado com o pessoal e o preço calculado no chute.\n\nO Kit MEI Organizado traz uma planilha de caixa simples: você lança entradas e saídas em 10 minutos por dia e vê o lucro do mês. E traz prompts de IA que calculam o seu preço passo a passo e montam a sua retirada mensal.\n\nFeito para MEIs e autônomos que fazem tudo sozinhos.\nE-book + planilha por R$ 27. Garantia de 7 dias.",
+      curto:"Vende todo dia e não sabe se lucra? Planilha de caixa + 50 prompts de IA para calcular preço e organizar o MEI. R$ 27, garantia de 7 dias.",
+      titulo:"Descubra quanto seu MEI realmente lucra", desc:"Planilha + 50 prompts de IA", cta:"Saiba mais",
+      roteiro:[["0–3 s","Celular mostrando extrato com várias entradas","Vendi o mês todo. Sobrou quanto?"],["3–9 s","Planilha: lança 3 vendas e 2 gastos na aba Lançamentos","10 minutos por dia"],["9–15 s","Aba Resumo: faturamento, saídas e lucro do mês","Agora eu sei meu lucro"],["15–20 s","Calculadora de preço mostrando o preço mínimo","E o preço certo do que eu vendo"],["20–25 s","Capa do e-book e da planilha","Kit MEI Organizado · R$ 27"]],
+      arte:"Print da aba Resumo da planilha em destaque, com o lucro do mês circulado em laranja. Texto da arte: \"Vende todo dia e não sabe se lucra?\" Rodapé: \"Planilha + 50 prompts · R$ 27\"." },
+    { n:"Anúncio 3", t:"Sem ideia de post", d:"Dor da divulgação. Bom para atrair quem ainda não pensou em finanças.",
+      hooks:["Sem ideia do que postar hoje?","7 dias de posts planejados em poucos minutos, só com o celular.","Seu Instagram parado está custando clientes."],
+      texto:"Você sabe que precisa postar, mas falta ideia, legenda e tempo?\n\nCopie o prompt, troque [tipo de negócio] pelo seu e a IA monta um calendário de 7 dias com o tema e a legenda de cada post. Tem prompt até para vídeos sem aparecer.\n\nO Kit MEI Organizado tem 50 prompts para divulgar, atender e organizar o caixa, cada um com exemplo preenchido.\nFunciona nas versões gratuitas do ChatGPT, Gemini ou Copilot.\n\nR$ 27. Acesso imediato. Garantia de 7 dias.",
+      curto:"Sem ideia de post? Um prompt monta 7 dias de conteúdo com tema e legenda. 50 prompts para divulgar, atender e organizar o seu MEI.",
+      titulo:"Nunca mais fique sem ideia de post", desc:"50 prompts de IA para MEI · R$ 27", cta:"Saiba mais",
+      roteiro:[["0–3 s","Tela do Instagram com o último post de semanas atrás","Sem ideia do que postar?"],["3–8 s","Cola o Prompt 16 no ChatGPT com \"confeitaria\"","Copiei este prompt do kit"],["8–16 s","Calendário de 7 dias aparece; rola devagar","Uma semana inteira de posts"],["16–20 s","Mostra o Prompt 18: vídeos sem aparecer","Até vídeo sem mostrar o rosto"],["20–25 s","Capa do e-book","50 prompts para MEI · R$ 27"]],
+      arte:"Calendário de 7 dias em cartões coloridos sobre fundo menta. Texto da arte: \"Uma semana de posts em poucos minutos.\" Selo: \"Prompt pronto para copiar\"." }
+  ];
+
+  const cp = (id, label="Copiar") => `<button class="cp" data-copy="${id}">${label}</button>`;
+  document.getElementById("ads").innerHTML = ads.map((a,i) => `
+    <article class="ad">
+      <div class="adh"><h3>${esc(a.n)}: ${esc(a.t)}</h3><p>${esc(a.d)}</p></div>
+      <div class="adb">
+        <div class="col">
+          <div class="k">Ganchos para testar (primeira linha do vídeo e da arte)</div>
+          <ol class="hooks">${a.hooks.map(h=>`<li>${esc(h)}</li>`).join("")}</ol>
+          <div class="k">Texto principal ${cp("t"+i)}</div>
+          <div class="txt" id="t${i}">${esc(a.texto)}</div>
+          <div class="k">Versão curta ${cp("c"+i)}</div>
+          <div class="txt" id="c${i}">${esc(a.curto)}</div>
+        </div>
+        <div class="col">
+          <div class="k">Título ${cp("h"+i)}</div>
+          <div class="txt" id="h${i}">${esc(a.titulo)}</div>
+          <div class="k">Descrição ${cp("d"+i)}</div>
+          <div class="txt" id="d${i}">${esc(a.desc)}</div>
+          <div class="k">Botão</div>
+          <div class="txt">${esc(a.cta)}</div>
+          <div class="k">Roteiro do vídeo (vertical 9:16, 20 a 25 s)</div>
+          <div class="scroll"><table class="stack"><thead><tr><th>Tempo</th><th>Na tela</th><th>Texto na tela</th></tr></thead>
+          <tbody>${a.roteiro.map(r=>`<tr><td data-l="Tempo">${esc(r[0])}</td><td data-l="Na tela">${esc(r[1])}</td><td data-l="Texto">${esc(r[2])}</td></tr>`).join("")}</tbody></table></div>
+          <div class="k">Imagem estática (1080 × 1350 e 1080 × 1920)</div>
+          <p style="margin:0">${esc(a.arte)}</p>
+        </div>
+      </div>
+    </article>`).join("");
+
+  const regras = [
+    ["Dias 1 a 3","Anúncio gastou R$ 30 e o CTR do link está abaixo de 0,8%","Pausar esse anúncio. O gancho não prende."],
+    ["Qualquer dia","Anúncio gastou R$ 45 (2× o limite) sem nenhuma venda","Pausar esse anúncio."],
+    ["Depois do dia 3","Custo por venda até R$ 14 por 3 dias seguidos","Aumentar a verba em 20% a cada 3 dias."],
+    ["Depois do dia 3","Custo por venda entre R$ 14 e R$ 22","Manter e testar um gancho novo no melhor anúncio."],
+    ["Dia 7","Custo por venda acima de R$ 22 em todos os anúncios","Parar e revisar a página e a oferta antes de gastar mais."],
+    ["Qualquer dia","Frequência acima de 2,5 e CTR caindo","Trocar o gancho ou a primeira cena do vídeo."],
+    ["Dia 7","Um conjunto com custo por venda bem menor que o outro","Desligar o pior e deixar a verba no melhor."]
+  ];
+  document.getElementById("regrasT").innerHTML = regras.map(r=>`<tr><td data-l="Quando">${esc(r[0])}</td><td data-l="Sinal">${esc(r[1])}</td><td data-l="Fazer">${esc(r[2])}</td></tr>`).join("");
+
+  const diag = [
+    ["CTR do link abaixo de 0,8%","Gancho ou imagem fraca: troque os 3 primeiros segundos"],
+    ["Muitos cliques e poucas finalizações de compra","Página: a promessa do anúncio não bate com o topo da página, ou a página está lenta"],
+    ["Finalizações iniciadas e poucas compras","Checkout: preço, formas de pagamento ou Pix não aprovado"],
+    ["Bom no dia 1 e piora rápido","Público pequeno ou anúncio cansado: amplie o público e troque o gancho"]
+  ];
+  document.getElementById("diagT").innerHTML = diag.map(r=>`<tr><td data-l="Você vê" style="white-space:normal">${esc(r[0])}</td><td data-l="Causa">${esc(r[1])}</td></tr>`).join("");
+
+  const checks = [
+    "Pixel da Meta conectado na Kiwify (Produto > Pixel) e evento Compra aparecendo no Gerenciador de Eventos",
+    "Página de vendas publicada, com o preço e o link de checkout certos",
+    "Fazer uma compra de teste e conferir se o evento Compra foi registrado",
+    "Domínio da página verificado no Gerenciador de Negócios",
+    "Parâmetros de URL nos anúncios: utm_source=facebook&utm_campaign=kit-mei-teste1&utm_content={{ad.name}}",
+    "Nomear cada anúncio pelo ângulo e gancho, por exemplo A1-desconto-gancho1",
+    "Gravar os 3 vídeos e criar as 3 imagens estáticas",
+    "Política de privacidade e termos no rodapé da página (LGPD)"
+  ];
+  document.getElementById("checks").innerHTML = checks.map((c,i)=>`<li><input type="checkbox" id="ck${i}"><label for="ck${i}">${esc(c)}</label></li>`).join("");
+  try { const saved = JSON.parse(localStorage.getItem("kitmei-checks")||"[]"); saved.forEach(i=>{const el=document.getElementById("ck"+i); if(el) el.checked=true;}); } catch {}
+  document.getElementById("checks").addEventListener("change", () => {
+    try { localStorage.setItem("kitmei-checks", JSON.stringify(checks.map((_,i)=>i).filter(i=>document.getElementById("ck"+i).checked))); } catch {}
+  });
+
+  const max = 60, even = 22;
+  const bars = [["Meta","R$ 14",14],["Limite (empate)","R$ 22",22],["Se 3% comprarem","R$ 44",44],["Se 2% comprarem","R$ 67",67]];
+  document.getElementById("bars").innerHTML = bars.map(b=>{
+    const w = Math.min(100, b[2]/max*100), col = b[2] < even ? "var(--ok)" : b[2] === even ? "var(--coin)" : "var(--red)";
+    return `<div class="mrow"><span class="lab">${esc(b[0])}</span><div class="track"><div class="fill" style="width:${w}%;background:${col}"></div><span class="even" style="left:${even/max*100}%"></span></div><span class="val">${esc(b[1])}${b[2]>max?" ▸":""}</span></div>`;
+  }).join("");
+
+  document.addEventListener("click", async e => {
+    const b = e.target.closest("[data-copy]"); if (!b) return;
+    const el = document.getElementById(b.dataset.copy), old = b.textContent;
+    try { await navigator.clipboard.writeText(el.textContent); b.textContent = "Copiado!"; }
+    catch { const r=document.createRange(); r.selectNodeContents(el); const s=getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Selecionado: Ctrl+C"; }
+    setTimeout(()=>b.textContent = old, 2000);
+  });
+}
+</script>
+</body>
+</html>

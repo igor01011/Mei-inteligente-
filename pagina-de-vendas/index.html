@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEI Inteligente: página de vendas</title>
+<meta name="claude:search" content="Página de vendas do e-book Kit MEI Organizado, com 50 prompts de IA e uma planilha de caixa para microempreendedores. Mostra uma conversa de WhatsApp de exemplo, prompts gratuitos para testar e copiar, o conteúdo do kit, um plano de 7 dias, a oferta com garantia e as perguntas frequentes. É uma landing page de infoproduto em verde-petróleo e laranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: landing page for a small-business e-book, warm and practical, never hype
+   IDEA the e-book itself: its teal illustrations, orange coin and serif headings, plus the WhatsApp chats the MEI answers every day
+   PICTURE a phone with a real chat: a customer asks for a discount and the kit's prompt writes the reply
+   COLOUR white ground, deep teal fields, mint panels, one orange coin accent for the buy buttons
+   TYPE Source Serif 4 for headings (the e-book's serif) + Figtree for text
+   LAYOUT laptop: title and offer left, phone right on a teal field; phone: title, phone, button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a19);--ink:light-dark(#0f2321,#e8f2f0);--soft:light-dark(#4a5f5c,#a9c1bd);--teal:light-dark(#0b5d56,#0f4a45);--teal2:light-dark(#0a4b45,#0a3532);--mint:light-dark(#e3f4ef,#142b29);--line:light-dark(#cfe5df,#24403d);--coin:#f6a623;--coin-ink:#3a2500;--chat:light-dark(#e9efe7,#0f2220);--bub:light-dark(#ffffff,#1d3633);--me:light-dark(#d8f7cf,#1f4a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{font-size:19px;color:var(--soft);max-width:62ch}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--teal2) 94%,transparent);backdrop-filter:blur(8px);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.navlinks{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.navlinks a{text-decoration:none;font-weight:500;opacity:.9}
+.navlinks a.buy{padding:8px 16px;min-height:40px;font-size:15px}
+@media(max-width:700px){.navlinks a:not(.buy){display:none}}
+.buy{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--coin);color:var(--coin-ink)!important;font-weight:800;font-size:18px;text-decoration:none;border-radius:14px;padding:16px 28px;min-height:56px;box-shadow:0 3px 0 #c47f0c;transition:transform .15s}
+.buy:hover{transform:translateY(-2px)}
+.buy:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--coin);outline-offset:3px}
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .lead{color:#d5ece7}
+.hero h1{margin:14px 0 18px}
+.tag{display:inline-block;background:#ffffff1f;border:1px solid #ffffff33;border-radius:99px;padding:5px 14px;font-size:15px;font-weight:600}
+.ticks{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--coin) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%233a2500' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.buyrow{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.buyrow small{color:#cfe6e1;font-size:15px}
+.phone{justify-self:center;width:min(360px,100%);background:#0a1f1d;border-radius:42px;padding:12px;box-shadow:0 30px 60px -20px #00000080,inset 0 0 0 2px #2c4b47}
+.screen{background:var(--chat);border-radius:32px;overflow:hidden;color:var(--ink)}
+.bar{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:14px 16px 12px}
+.av{width:36px;height:36px;border-radius:50%;background:#f3c9a8;display:grid;place-items:center;font-weight:800;color:#6b3b1a;font-size:15px}
+.bar b{display:block;font-size:15px}.bar span{font-size:13px;opacity:.85}
+.msgs{padding:14px 12px 16px;display:grid;gap:8px;min-height:420px;align-content:start;font-size:15px;line-height:1.45}
+.m{max-width:86%;padding:8px 11px 6px;border-radius:12px;background:var(--bub);box-shadow:0 1px 0 #0000001a}
+.m.me{justify-self:end;background:var(--me)}
+.m time{display:block;text-align:right;font-size:12px;color:var(--soft);margin-top:2px}
+.ai{justify-self:center;font-size:13px;background:#fff3d6;color:#5a3d00;border-radius:8px;padding:5px 10px;text-align:center}
+.typing{opacity:0;transform:translateY(6px);animation:in .5s ease forwards}
+.typing:nth-child(2){animation-delay:.4s}.typing:nth-child(3){animation-delay:1.4s}.typing:nth-child(4){animation-delay:2.2s}
+@keyframes in{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.typing{animation:none;opacity:1;transform:none}.buy{transition:none}html{scroll-behavior:auto}}
+.pains{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.pain{background:var(--mint);border-radius:18px;padding:22px}
+.pain svg{width:44px;height:44px;margin-bottom:10px}
+.pain p{color:var(--soft);margin:0;font-size:16px}
+.demo{background:var(--mint)}
+.demo .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tabs{display:grid;gap:10px;margin-top:20px}
+.tabs button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:14px 18px;font-weight:600;min-height:44px}
+.tabs button[aria-selected=true]{border-color:var(--teal);background:var(--teal);color:#fff}
+.tabs button span{font-size:14px;opacity:.75;white-space:nowrap}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.card .lbl{font-weight:700;color:var(--teal);margin-bottom:6px}
+:root[data-theme=dark] .card .lbl{color:#7fd3c6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .lbl{color:#7fd3c6}}
+.prompt{background:var(--mint);border-radius:12px;padding:16px;margin-bottom:16px;white-space:pre-wrap}
+.ex{color:var(--soft);font-size:16px}
+.copy{all:unset;cursor:pointer;background:var(--teal);color:#fff;font-weight:700;border-radius:12px;padding:12px 20px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center}
+.inside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.part{border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:4px;align-content:start}
+.part .n{font-family:"Source Serif 4",Georgia,serif;font-size:34px;font-weight:700;color:var(--teal);line-height:1}
+:root[data-theme=dark] .part .n{color:#7fd3c6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .part .n{color:#7fd3c6}}
+.part b{font-size:18px}.part span{color:var(--soft);font-size:16px}
+.extra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:20px}
+.sheet{width:100%;border-collapse:collapse;font-size:16px}
+.sheet th,.sheet td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.sheet th{color:var(--soft);font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.steps li{counter-increment:s;padding-top:58px;position:relative}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--coin);color:var(--coin-ink);font-weight:800;font-size:20px;display:grid;place-items:center}
+.steps p{color:var(--soft);font-size:16px}
+.week{background:var(--teal);color:#fff}
+.week .lead{color:#d5ece7}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:28px}
+.day{background:#ffffff14;border:1px solid #ffffff2b;border-radius:16px;padding:16px 14px}
+.day b{display:block;font-size:14px;color:var(--coin);margin-bottom:4px}
+.day p{margin:0;font-size:15px;line-height:1.45}
+.fit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:24px}
+.fit ul{margin:10px 0 0;padding-left:20px}.fit li{margin-bottom:6px}
+.offer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.box{background:var(--bg);border:3px solid var(--teal);border-radius:24px;padding:clamp(22px,3vw,36px);box-shadow:0 18px 40px -24px #0b5d5680}
+.box ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:10px}
+.box li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.box li span{color:var(--soft);white-space:nowrap}
+.price{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(48px,6vw,64px);font-weight:700;line-height:1;white-space:nowrap;margin:6px 0 4px}
+.box .buy{width:100%;margin-top:16px}
+.pay{color:var(--soft);font-size:15px;margin-top:12px;text-align:center}
+.shield{display:flex;gap:16px;align-items:flex-start;background:var(--mint);border-radius:20px;padding:22px;margin-top:18px}
+.shield svg{flex:none;width:52px;height:52px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+.faq summary::after{content:"+";font-size:26px;color:var(--teal);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--soft)}
+.faq .wrap{max-width:860px}
+.final{background:var(--teal2);color:#fff;text-align:center}
+.final h2{max-width:22ch;margin:0 auto 14px}
+.final p{color:#d5ece7;max-width:56ch;margin:0 auto 26px}
+footer{background:#071a18;color:#a7c2bd;font-size:14px;padding:28px max(5vw,16px)}
+footer .wrap{display:grid;gap:8px}
+.mbuy{display:none}
+@media(max-width:900px){.hero .wrap,.demo .wrap,.offer .wrap{grid-template-columns:minmax(0,1fr)}.pains{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.days{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){body{font-size:16px}.pains,.steps,.extra,.fit{grid-template-columns:minmax(0,1fr)}.days{grid-template-columns:repeat(2,minmax(0,1fr))}.msgs{min-height:0}.buy{width:100%}.mbuy{display:block;position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--teal2)}.mbuy .buy{min-height:50px;padding:12px}footer{padding-bottom:96px}.sheet{font-size:14px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#topo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="22" height="16" rx="3" fill="#e3f4ef"/><path d="M7 19l5-5 3 3 6-6" fill="none" stroke="#0b5d56" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="9" y="23" width="10" height="3" rx="1" fill="#e3f4ef"/><circle cx="25" cy="8" r="6" fill="#f6a623"/><text x="25" y="10.5" font-size="7" font-weight="800" text-anchor="middle" fill="#3a2500" font-family="Figtree,sans-serif">R$</text></svg>MEI Inteligente</a>
+  <div class="navlinks"><a href="#teste">Teste grátis</a><a href="#conteudo">O que tem no kit</a><a href="#duvidas">Dúvidas</a><a class="buy" href="#oferta" data-buy>Quero o kit</a></div>
+</div></nav>
+
+<header class="hero band" id="topo"><div class="wrap">
+  <div>
+    <span class="tag">E-book + planilha para MEIs e autônomos</span>
+    <h1>Seu MEI organizado com IA em 10 minutos por dia</h1>
+    <p class="lead">O Kit MEI Organizado traz 50 prompts prontos para responder clientes, divulgar o negócio e controlar o caixa, com uma planilha que mostra quanto realmente sobrou no mês. É só copiar, trocar os dados entre colchetes e colar na IA.</p>
+    <ul class="ticks">
+      <li>50 prompts com exemplo preenchido, organizados em 7 partes</li>
+      <li>Planilha de caixa com calculadora de preço e ponto de equilíbrio</li>
+      <li>Funciona no ChatGPT, Claude, Gemini ou Copilot, inclusive nas versões gratuitas</li>
+    </ul>
+    <div class="buyrow"><a class="buy" href="#oferta" data-buy>Quero o kit por <span data-price></span></a><small>Acesso imediato · Garantia de 7 dias</small></div>
+  </div>
+  <div class="phone" role="img" aria-label="Exemplo de conversa no WhatsApp em que a resposta ao pedido de desconto foi escrita com o Prompt 01 do kit">
+    <div class="screen">
+      <div class="bar"><div class="av">CA</div><div><b>Camila (cliente)</b><span>online</span></div></div>
+      <div class="msgs">
+        <div class="m typing">Oi! Amei o bolo de chocolate de R$ 180. Consegue fazer com 20% de desconto? 🙏<time>14:02</time></div>
+        <div class="ai typing">Resposta escrita com o Prompt 01: cliente que pediu desconto</div>
+        <div class="m me typing">Oi, Camila! Que bom que gostou 😊 O valor de R$ 180 já inclui ingredientes de primeira e a decoração feita à mão. Para caber no seu orçamento, posso fazer o tamanho médio por R$ 140, com o mesmo recheio. Quer que eu reserve sua data?<time>14:04</time></div>
+        <div class="m typing">Perfeito, pode reservar para sábado!<time>14:05</time></div>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Você faz tudo sozinho, e o dia não fecha</h2>
+  <p class="lead">Atender, produzir, postar, cobrar e ainda cuidar das contas. O kit resolve as tarefas que mais tomam tempo de quem é MEI.</p>
+  <div class="pains">
+    <div class="pain"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="8" width="30" height="22" rx="6" fill="#0b5d56"/><path d="M12 30l-4 8 10-8" fill="#0b5d56"/><circle cx="13" cy="19" r="2.4" fill="#fff"/><circle cx="19" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/><circle cx="35" cy="10" r="6" fill="#f6a623"/></svg><h3>Mensagens sem fim</h3><p>Pedido de desconto, cliente que sumiu, cobrança atrasada. Você perde tempo pensando no que responder.</p></div>
+    <div class="pain"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="4" width="22" height="36" rx="5" fill="#0b5d56"/><rect x="13" y="9" width="16" height="24" rx="2" fill="#e3f4ef"/><path d="M18 17l7 4-7 4z" fill="#f6a623"/></svg><h3>Redes paradas</h3><p>Você sabe que precisa postar, mas falta ideia, legenda e tempo para gravar.</p></div>
+    <div class="pain"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="17" fill="#0b5d56"/><text x="22" y="28" font-size="15" font-weight="800" text-anchor="middle" fill="#fff" font-family="Figtree,sans-serif">R$</text><circle cx="34" cy="10" r="6" fill="#f6a623"/><path d="M31 10h6" stroke="#3a2500" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Dinheiro que some</h3><p>Entra venda todo dia, mas no fim do mês você não sabe se teve lucro.</p></div>
+    <div class="pain"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="9" width="32" height="29" rx="5" fill="#0b5d56"/><rect x="6" y="9" width="32" height="8" rx="4" fill="#0a4b45"/><g fill="#e3f4ef"><rect x="11" y="21" width="6" height="5" rx="1"/><rect x="19" y="21" width="6" height="5" rx="1"/><rect x="27" y="21" width="6" height="5" rx="1"/><rect x="11" y="29" width="6" height="5" rx="1"/></g><rect x="19" y="29" width="6" height="5" rx="1" fill="#f6a623"/></svg><h3>Preço no chute</h3><p>Sem saber o custo real, você cobra pouco ou perde cliente cobrando demais.</p></div>
+  </div>
+</div></section>
+
+<section class="demo band" id="teste"><div class="wrap">
+  <div>
+    <h2>Teste 3 prompts do kit agora, de graça</h2>
+    <p class="lead">Escolha uma situação, copie o prompt, troque o que está entre colchetes e cole na IA que você já usa.</p>
+    <div class="tabs" role="tablist" aria-label="Prompts de exemplo" id="tabs"></div>
+  </div>
+  <div class="card" role="tabpanel" id="painel" aria-live="polite"></div>
+</div></section>
+
+<section class="band" id="conteudo"><div class="wrap">
+  <h2>O que tem dentro do kit</h2>
+  <p class="lead">50 prompts em 7 partes, mais 5 bônus, glossário, erros comuns e a planilha. Cada prompt vem com um exemplo preenchido para você ver como adaptar.</p>
+  <div class="inside" id="partes"></div>
+  <div class="extra">
+    <div class="card">
+      <div class="lbl">Planilha de caixa</div>
+      <h3>Saiba quanto entrou, quanto saiu e quanto sobrou</h3>
+      <div class="scroll"><table class="sheet">
+        <thead><tr><th>Aba</th><th>Para que serve</th></tr></thead>
+        <tbody>
+          <tr><td>Comece aqui</td><td>Instruções e legenda de cores</td></tr>
+          <tr><td>Lançamentos</td><td>Cada entrada e saída do dia</td></tr>
+          <tr><td>Resumo</td><td>Faturamento, lucro, margem e projeção do limite anual</td></tr>
+          <tr><td>Calculadora de preço</td><td>Preço mínimo, preço sugerido e ponto de equilíbrio</td></tr>
+          <tr><td>Listas</td><td>Categorias e formas de pagamento</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="lbl">Bônus e guias</div>
+      <h3>Tudo para começar sem travar</h3>
+      <ul>
+        <li>Ficha do negócio: preencha uma vez e a IA responde com a cara do seu negócio</li>
+        <li>Como escrever um bom prompt, com antes e depois</li>
+        <li>5 prompts extras: catálogo, avaliações no Google, combinados do serviço, datas para vender e melhorar o seu próprio prompt</li>
+        <li>Glossário do MEI em palavras simples</li>
+        <li>Erros comuns ao usar IA e como evitar</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Como usar em 4 passos</h2>
+  <ol class="steps">
+    <li><h3>Escolha</h3><p>Pegue o prompt que combina com a situação de hoje.</p></li>
+    <li><h3>Personalize</h3><p>Troque os campos entre colchetes pelos dados do seu negócio.</p></li>
+    <li><h3>Peça</h3><p>Cole na IA e leia a resposta com atenção.</p></li>
+    <li><h3>Revise</h3><p>Ajuste o tom: peça "mais curto", "mais simpático" ou "3 versões".</p></li>
+  </ol>
+</div></section>
+
+<section class="week band"><div class="wrap">
+  <h2>Seus primeiros 7 dias já vêm planejados</h2>
+  <p class="lead">O kit termina com um roteiro simples: uma tarefa por dia, cada uma ligada a um prompt ou à planilha.</p>
+  <div class="days" id="dias"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Para quem é o kit</h2>
+  <div class="fit">
+    <div class="card"><div class="lbl">É para você se</div><ul>
+      <li>É MEI ou autônomo e faz quase tudo sozinho</li>
+      <li>Atende clientes pelo WhatsApp e Instagram</li>
+      <li>Quer usar IA mas não sabe o que pedir</li>
+      <li>Quer saber o lucro do mês sem aprender ferramentas técnicas</li>
+    </ul></div>
+    <div class="card"><div class="lbl">Não é para você se</div><ul>
+      <li>Procura fórmula para ganhar dinheiro fácil</li>
+      <li>Quer que a IA tome as decisões por você</li>
+      <li>Precisa de contabilidade completa ou de um contador: o kit organiza, não substitui orientação profissional</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="offer band" id="oferta" style="background:var(--mint)"><div class="wrap">
+  <div>
+    <h2>Comece hoje e organize o seu MEI ainda esta semana</h2>
+    <p class="lead">Você recebe o e-book e a planilha logo após a compra, pelo e-mail e pela área de membros da Kiwify. Pode usar no celular ou no computador.</p>
+    <div class="shield"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 4l18 7v13c0 12-8 20-18 24C16 44 8 36 8 24V11z" fill="#0b5d56"/><path d="M18 26l6 6 11-12" fill="none" stroke="#f6a623" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h3>Garantia de 7 dias</h3><p style="margin:0">Se o kit não servir para você, peça o reembolso em até 7 dias direto pela Kiwify. Sem perguntas.</p></div></div>
+  </div>
+  <div class="box">
+    <h3>Kit MEI Organizado</h3>
+    <ul>
+      <li>E-book com 50 prompts <span>7 partes</span></li>
+      <li>5 prompts bônus <span>B1 a B5</span></li>
+      <li>Planilha de caixa <span>5 abas</span></li>
+      <li>Ficha do negócio e guia de prompts <span>incluso</span></li>
+      <li>Plano dos primeiros 7 dias <span>incluso</span></li>
+    </ul>
+    <div>Tudo por</div>
+    <div class="price" data-price></div>
+    <div style="color:var(--soft)" data-parcela></div>
+    <a class="buy" href="#oferta" data-buy>Quero o meu kit agora</a>
+    <p class="pay">Pagamento seguro pela Kiwify · Pix, cartão ou boleto</p>
+  </div>
+</div></section>
+
+<section class="faq band" id="duvidas"><div class="wrap" id="faq">
+  <h2>Perguntas frequentes</h2>
+</div></section>
+
+<section class="final band"><div class="wrap">
+  <h2>Menos tempo pensando no que responder, mais tempo vendendo</h2>
+  <p>50 prompts prontos e uma planilha que mostra o seu lucro. Comece pelo prompt de hoje.</p>
+  <a class="buy" href="#oferta" data-buy>Quero o kit por <span data-price></span></a>
+</div></section>
+
+<footer><div class="wrap">
+  <b style="color:#fff">MEI Inteligente · Kit MEI Organizado</b>
+  <span>Os exemplos da página são ilustrativos. O resultado depende do seu negócio e da sua execução. Este material não substitui orientação contábil, jurídica ou financeira profissional. Regras do MEI podem mudar: confirme sempre no Portal do Empreendedor.</span>
+</div></footer>
+
+<div class="mbuy"><a class="buy" href="#oferta" data-buy>Quero o kit por <span data-price></span></a></div>
+
+<script>
+{
+  /* Configure aqui: preço e link do checkout da Kiwify */
+  const CONFIG = {
+    preco: "R$ 27",
+    parcela: "ou em até 3x no cartão",
+    checkout: "" /* cole o link, por exemplo https://pay.kiwify.com.br/xxxxxx */
+  };
+
+  const prompts = [
+    {t:"Cliente pediu desconto", n:"Prompt 01", p:"Você é uma especialista em atendimento ao cliente. Tenho [tipo de negócio] e um cliente pediu [X% de desconto] em [produto ou serviço] de R$ [valor]. Escreva uma resposta educada que mantenha o preço, mostre o valor do meu trabalho e ofereça uma alternativa. Máximo 4 linhas, tom [simpático], para WhatsApp.", e:"Exemplo: [tipo de negócio] = salão de beleza; [X% de desconto] = 15%; [produto ou serviço] = escova e hidratação; [valor] = 90."},
+    {t:"Calcular o preço de venda", n:"Prompt 09", p:"Você é uma consultora financeira para pequenos negócios. Quero calcular o preço de [produto ou serviço]. Meus custos: [liste materiais, embalagem, taxas e o tempo gasto, com o valor da minha hora de trabalho]. Quero uma margem de lucro de [X%] sobre o preço de venda. Mostre a conta passo a passo, em uma tabela, e diga qual é o preço mínimo: abaixo dele eu tenho prejuízo ou deixo de receber pelo meu trabalho. Se faltar informação, pergunte antes.", e:"Exemplo: caixa de brigadeiros; ingredientes R$ 14, embalagem R$ 3, gás e energia R$ 2, 1 hora de trabalho a R$ 15; margem de 30%."},
+    {t:"Calendário de posts de 7 dias", n:"Prompt 16", p:"Você é uma especialista em redes sociais para pequenos negócios. Tenho [tipo de negócio] em [cidade ou bairro], meu público é [descrição] e meu objetivo nesta semana é [vender mais, divulgar uma novidade ou ganhar seguidores]. Crie um calendário de 7 dias com: tipo de post (foto, carrossel, vídeo ou story), tema e uma ideia de legenda em 1 linha. Posts simples, que eu consiga fazer só com o celular.", e:"Exemplo: marmitaria fitness; público de 25 a 40 anos que trabalha fora; objetivo: vender mais."}
+  ];
+
+  const partes = [
+    ["8","Clientes e vendas","Conversar, orçar, cobrar e fidelizar"],
+    ["7","Preço e dinheiro","Calcular preço, lucro e gastos"],
+    ["7","Redes sociais","Posts, vídeos sem aparecer e promoções"],
+    ["7","Atendimento e WhatsApp","Respostas rápidas e agendamentos"],
+    ["7","Rotina e organização","Semana, prioridades e automações"],
+    ["7","Obrigações do MEI","Lembretes, recibos e comprovantes"],
+    ["7","Crescimento","Metas, testes, concorrência e parcerias"],
+    ["5","Bônus","Catálogo, avaliações no Google, combinados e datas para vender"]
+  ];
+
+  const dias = [
+    "Apague os exemplos da planilha e registre o dia",
+    "Separe o dinheiro do negócio e do pessoal",
+    "Calcule o preço do produto mais vendido",
+    "Crie respostas rápidas para o WhatsApp",
+    "Monte o calendário de posts",
+    "Registre as datas das suas obrigações",
+    "Revise a semana e escolha um teste para o mês"
+  ];
+
+  const faq = [
+    ["Preciso pagar alguma IA?","Não. Os prompts funcionam nas versões gratuitas do ChatGPT, Claude, Gemini ou Copilot. As versões pagas só respondem mais rápido ou aceitam textos maiores."],
+    ["Não entendo nada de tecnologia. Vou conseguir?","Sim. Cada prompt é um texto para copiar e colar, com um exemplo preenchido. Você só troca o que está entre colchetes pelos dados do seu negócio."],
+    ["Serve para o meu tipo de negócio?","Os prompts servem para comércio e serviços: confeitaria, salão, barbearia, limpeza, ateliê, oficina, loja online e outros. A ficha do negócio adapta as respostas ao seu caso."],
+    ["Como recebo o kit?","Logo após a confirmação do pagamento você recebe o acesso por e-mail e pela área de membros da Kiwify, com o e-book em PDF e a planilha."],
+    ["A planilha funciona no celular?","Sim, no Google Planilhas pelo celular ou no Excel e no Google Planilhas pelo computador."],
+    ["O kit substitui um contador?","Não. Ele ajuda a organizar as informações e a conversar melhor com o contador. Regras do MEI, como limite de faturamento e DAS, devem ser confirmadas no Portal do Empreendedor."],
+    ["E se eu não gostar?","Você tem 7 dias de garantia. Peça o reembolso pela própria Kiwify e recebe o valor de volta."]
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  document.querySelectorAll("[data-price]").forEach(el => el.textContent = CONFIG.preco);
+  document.querySelectorAll("[data-parcela]").forEach(el => el.textContent = CONFIG.parcela);
+  if (CONFIG.checkout) document.querySelectorAll("[data-buy]").forEach(a => { a.href = CONFIG.checkout; a.rel = "noopener"; });
+
+  document.getElementById("partes").innerHTML = partes.map((x,i) =>
+    `<div class="part"><span class="n">${esc(x[0])}</span><b>${i<7?(i+1)+". ":""}${esc(x[1])}</b><span>${esc(x[2])}</span></div>`).join("");
+  document.getElementById("dias").innerHTML = dias.map((d,i) =>
+    `<div class="day"><b>Dia ${i+1}</b><p>${esc(d)}</p></div>`).join("");
+  document.getElementById("faq").insertAdjacentHTML("beforeend", faq.map(f =>
+    `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join(""));
+
+  const tabs = document.getElementById("tabs"), painel = document.getElementById("painel");
+  tabs.innerHTML = prompts.map((x,i) =>
+    `<button role="tab" id="tab${i}" aria-controls="painel" aria-selected="${i===0}">${esc(x.t)}<span>${esc(x.n)}</span></button>`).join("");
+
+  const show = i => {
+    const x = prompts[i];
+    tabs.querySelectorAll("button").forEach((b,j) => b.setAttribute("aria-selected", j===i));
+    painel.innerHTML = `<div class="lbl">${esc(x.n)} · ${esc(x.t)}</div><div class="prompt" id="txt">${esc(x.p)}</div><p class="ex">${esc(x.e)}</p><button class="copy" id="copiar">Copiar prompt</button>`;
+    document.getElementById("copiar").addEventListener("click", async e => {
+      const b = e.currentTarget;
+      try { await navigator.clipboard.writeText(x.p); b.textContent = "Copiado!"; }
+      catch { const r = document.createRange(); r.selectNodeContents(document.getElementById("txt")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Texto selecionado: copie com Ctrl+C"; }
+      setTimeout(() => b.textContent = "Copiar prompt", 2200);
+    });
+  };
+  tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (b) show([...tabs.children].indexOf(b)); });
+  tabs.addEventListener("keydown", e => {
+    const i = [...tabs.children].findIndex(b => b.getAttribute("aria-selected") === "true");
+    if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); const n=(i+1)%prompts.length; show(n); tabs.children[n].focus(); }
+    if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); const n=(i-1+prompts.length)%prompts.length; show(n); tabs.children[n].focus(); }
+  });
+  show(0);
+}
+</script>
+</body>
+</html>
