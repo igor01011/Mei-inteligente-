@@ -33,6 +33,8 @@ def main():
     p.add_argument("--taxa-pct", type=float, default=8.99, help="taxa percentual da plataforma (padrão 8.99)")
     p.add_argument("--taxa-fixa", type=float, default=2.49, help="taxa fixa por transação (padrão 2.49)")
     p.add_argument("--imposto-pct", type=float, default=6.0, help="imposto sobre a receita (padrão 6; MEI: use 0)")
+    p.add_argument("--imposto-anuncio-pct", type=float, default=12.15,
+                   help="imposto que o Meta cobra por cima do gasto com anúncios no Brasil (padrão 12.15; confira na fatura, use 0 se não for cobrado)")
     p.add_argument("--custo-extra", type=float, default=0.0, help="outros custos por venda (entrega, ferramentas)")
     p.add_argument("--margem-alvo", type=float, default=20.0, help="margem de lucro desejada em % da receita bruta")
     p.add_argument("--cpa-atual", type=float, help="CPA atual para comparar")
@@ -51,9 +53,12 @@ def main():
     impostos = ticket * imp
     liquido = ticket - taxas - impostos - a.custo_extra
 
-    cpa_eq = liquido
-    roas_eq = ticket / liquido if liquido > 0 else float("inf")
-    cpa_alvo = liquido - ticket * a.margem_alvo / 100
+    # O Gerenciador mostra o gasto sem o imposto sobre anúncios; a fatura cobra com ele.
+    # Os CPAs abaixo são no número que aparece no Gerenciador.
+    fator_ads = 1 + a.imposto_anuncio_pct / 100
+    cpa_eq = liquido / fator_ads
+    roas_eq = ticket / cpa_eq if cpa_eq > 0 else float("inf")
+    cpa_alvo = (liquido - ticket * a.margem_alvo / 100) / fator_ads
     roas_alvo = ticket / cpa_alvo if cpa_alvo > 0 else float("inf")
 
     print("=== Economia unitária (por compra do produto principal) ===")
@@ -69,6 +74,7 @@ def main():
         print(f"Custos extras:             -{brl(a.custo_extra)}")
     print(f"Receita líquida por venda: {brl(liquido)}")
     print()
+    print(f"(CPAs e ROAS como aparecem no Gerenciador, já contando {a.imposto_anuncio_pct:g}% de imposto sobre o gasto)")
     print(f"CPA de equilíbrio:         {brl(cpa_eq)}   (ROAS de equilíbrio {roas_eq:.2f})")
     if cpa_alvo > 0:
         print(f"CPA alvo ({a.margem_alvo:.0f}% de margem):   {brl(cpa_alvo)}   (ROAS alvo {roas_alvo:.2f})")
@@ -76,7 +82,7 @@ def main():
         print(f"CPA alvo ({a.margem_alvo:.0f}% de margem):   impossível: a margem pedida é maior que a líquida")
     print(f"Corte de teste (2x CPA alvo sem compra): {brl(max(cpa_alvo, 0) * 2)}")
     if a.cpa_atual:
-        lucro = liquido - a.cpa_atual
+        lucro = liquido - a.cpa_atual * fator_ads
         status = "LUCRO" if lucro > 0 else "PREJUÍZO"
         print()
         print(f"CPA atual {brl(a.cpa_atual)} -> {status} de {brl(abs(lucro))} por venda "

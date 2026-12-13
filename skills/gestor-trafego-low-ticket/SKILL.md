@@ -31,7 +31,10 @@ fica abaixo de R$ 15–30. Por isso:
    ```
 
    Ele devolve ticket médio, receita líquida por venda, CPA e ROAS de equilíbrio e o
-   CPA alvo para a margem desejada. Se faltar dado, assuma valores típicos, diga
+   CPA alvo para a margem desejada, já descontando o imposto que o Meta cobra por
+   cima do gasto com anúncios no Brasil (padrão 12,15%, ajuste com
+   `--imposto-anuncio-pct`): R$ 100 no Gerenciador viram ~R$ 112 na fatura, e quem
+   esquece disso acha que está no lucro quando está no zero. Se faltar dado, assuma valores típicos, diga
    quais assumiu e mostre a conta. As taxas da Kiwify mudam: se a ferramenta
    `store_fees` estiver disponível, use-a em vez de supor.
 
