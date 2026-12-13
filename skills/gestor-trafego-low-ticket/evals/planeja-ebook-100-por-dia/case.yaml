@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: planeja-ebook-100-por-dia
+expected_outcome: |
+  Plano de lançamento com contas de CPA de equilíbrio e alvo usando o bump e as taxas, estrutura de teste coerente com R$ 100/dia, regras de corte e escala com números do produto, checklist de pixel/UTM e cronograma.
