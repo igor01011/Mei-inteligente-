@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: analisa-conjuntos-o-que-fazer
+expected_outcome: |
+  Calcula receita líquida e CPA de equilíbrio descontando taxas, conclui prejuízo geral, decide por conjunto (CJ01 melhor, CJ02 pausar, CJ03 aguardar por pouco gasto, CJ04 problema de checkout), e recomenda criar order bump/upsell.
