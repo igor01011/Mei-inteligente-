@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PREENCHER: resultado + público/marca</title>
+<meta name="description" content="PREENCHER: até ~155 caracteres com benefício e chamada.">
+<meta property="og:title" content="PREENCHER">
+<meta property="og:description" content="PREENCHER">
+<meta property="og:type" content="website">
+<!-- <meta property="og:image" content="https://dominio/img/og.jpg"> 1200x630 -->
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens: troque aqui a direção visual (veja references/design.md) ===== */
+:root{
+  --bg:#ffffff; --bg-alt:#f5f7fa; --bg-dark:#0f172a;
+  --text:#0f172a; --text-soft:#475569; --text-on-dark:#f1f5f9;
+  --accent:#1d4ed8; --accent-text:#ffffff; --accent-soft:#e0e7ff;
+  --ok:#15803d; --border:#e2e8f0;
+  --font-title:"Inter Tight",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --radius:14px; --shadow:0 10px 30px -12px rgb(0 0 0 / .18);
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;--s-10:128px;
+}
+/* ===== Reset ===== */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--font-body);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:var(--accent)}
+h1,h2,h3{font-family:var(--font-title);line-height:1.12;letter-spacing:-.02em;margin:0 0 var(--s-4);overflow-wrap:anywhere;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5vw + 1rem,4rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3vw + 1rem,2.75rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0 0 var(--s-4);text-wrap:pretty}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* ===== Layout ===== */
+.container{width:min(1120px,100% - 2rem);margin-inline:auto}
+.narrow{max-width:65ch}
+.section{padding:var(--s-8) 0}
+@media (min-width:768px){.section{padding:var(--s-9) 0}}
+.section--alt{background:var(--bg-alt)}
+.section--dark{background:var(--bg-dark);color:var(--text-on-dark)}
+.section--dark .muted{color:#94a3b8}
+.section--dark .offer .muted{color:var(--text-soft)}
+.center{text-align:center}.center .narrow{margin-inline:auto}
+.muted{color:var(--text-soft)}
+.eyebrow{display:inline-block;font-size:.85rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:var(--s-1) var(--s-3);border-radius:999px;margin-bottom:var(--s-4)}
+.grid{display:grid;gap:var(--s-5);grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+/* ===== Header ===== */
+.header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--border)}
+.header .container{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);min-height:64px}
+.logo{font:800 1.15rem var(--font-title);color:var(--text);text-decoration:none}
+.nav{display:none;gap:var(--s-5)}
+.nav a{color:var(--text-soft);text-decoration:none;font-weight:600}
+.nav a:hover{color:var(--text)}
+@media (min-width:900px){.nav{display:flex}}
+/* ===== Hero ===== */
+.hero{padding:var(--s-7) 0 var(--s-8)}
+.hero .container{display:grid;gap:var(--s-7);align-items:center}
+@media (min-width:900px){.hero{padding:var(--s-9) 0}.hero .container{grid-template-columns:1.1fr .9fr}}
+.hero .lead{font-size:1.2rem;color:var(--text-soft);max-width:52ch}
+.micro{font-size:.9rem;color:var(--text-soft);margin-top:var(--s-3)}
+/* ===== Botões ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);min-height:54px;padding:0 var(--s-6);border-radius:999px;background:var(--accent);color:var(--accent-text);font:700 1.05rem var(--font-body);text-decoration:none;border:2px solid var(--accent);cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,filter .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);filter:brightness(1.05)}
+.btn--ghost{background:transparent;color:var(--accent)}
+.btn svg{width:20px;height:20px}
+@media (max-width:599px){.btn{width:100%}}
+/* ===== Mockup de e-book em CSS ===== */
+.book{aspect-ratio:3/4;width:min(320px,80%);margin-inline:auto;border-radius:6px 14px 14px 6px;background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#000));color:#fff;padding:var(--s-6);display:flex;flex-direction:column;justify-content:flex-end;box-shadow:inset 8px 0 0 rgb(0 0 0 / .18),0 30px 60px -20px rgb(0 0 0 / .45);transform:rotate(-4deg)}
+.book strong{font:800 1.7rem/1.1 var(--font-title)}
+/* ===== Cards, lista check ===== */
+.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:var(--s-6)}
+.section--alt .card{border-color:transparent;box-shadow:var(--shadow)}
+.checks{list-style:none;padding:0;margin:0 0 var(--s-5);display:grid;gap:var(--s-3)}
+.checks li{display:flex;gap:var(--s-3);align-items:flex-start}
+.checks li::before{content:"";flex:0 0 22px;height:22px;margin-top:3px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat}
+/* ===== Bento grid ===== */
+.bento{display:grid;gap:var(--s-4);grid-template-columns:1fr}
+@media (min-width:768px){.bento{grid-template-columns:repeat(3,1fr)}.bento .wide{grid-column:span 2}.bento .tall{grid-row:span 2}}
+/* ===== Depoimento ===== */
+.quote{margin:0}.quote blockquote{margin:0 0 var(--s-4);font-size:1.05rem}
+.quote figcaption{display:flex;align-items:center;gap:var(--s-3);font-size:.95rem}
+.quote img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+/* ===== Oferta ===== */
+.offer{max-width:520px;margin-inline:auto;background:var(--bg);color:var(--text);border:2px solid var(--accent);border-radius:calc(var(--radius) + 6px);padding:var(--s-7) var(--s-6);box-shadow:var(--shadow);text-align:center}
+.price{font:800 3.2rem/1 var(--font-title);margin:var(--s-3) 0}
+.price small{font-size:1rem;font-weight:600;color:var(--text-soft)}
+.offer .checks{text-align:left}
+.guarantee{display:flex;gap:var(--s-4);align-items:center;max-width:640px;margin:var(--s-7) auto 0;text-align:left}
+.guarantee .seal{flex:0 0 72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font:800 1.4rem var(--font-title)}
+/* ===== FAQ ===== */
+.faq details{border-bottom:1px solid var(--border);padding:var(--s-4) 0}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:var(--s-4)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--accent);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:var(--s-3) 0 0;color:var(--text-soft)}
+/* ===== Rodapé ===== */
+.footer{padding:var(--s-7) 0;font-size:.9rem;color:var(--text-soft);border-top:1px solid var(--border)}
+.footer a{color:inherit}
+/* ===== WhatsApp flutuante (só institucional/serviços) ===== */
+.wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:var(--shadow);z-index:20}
+.wa svg{width:30px;height:30px;fill:#fff}
+/* ===== Entrada suave das seções ===== */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@supports (animation-timeline:view()){
+  .reveal{opacity:1;transform:none;transition:none;animation:fade-up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  @keyframes fade-up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a class="logo" href="./">PREENCHER Marca</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#conteudo">O que tem</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn--ghost" href="#oferta" style="min-height:42px;width:auto;padding:0 18px">Quero</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <span class="eyebrow">PREENCHER público</span>
+        <h1>PREENCHER: resultado específico</h1>
+        <p class="lead">PREENCHER: como + objeção principal derrubada.</p>
+        <a class="btn js-checkout" href="#oferta">PREENCHER ação + preço
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="micro">Acesso imediato · Pix ou cartão · Garantia de 7 dias</p>
+      </div>
+      <div class="book" role="img" aria-label="Capa do produto"><span>E-book</span><strong>PREENCHER título</strong></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="conteudo">
+    <div class="container">
+      <div class="center reveal"><h2>O que você recebe</h2><p class="muted narrow">PREENCHER</p></div>
+      <div class="bento reveal">
+        <div class="card wide"><h3>PREENCHER item principal</h3><p class="muted">Benefício.</p></div>
+        <div class="card tall"><h3>PREENCHER</h3><p class="muted">Benefício.</p></div>
+        <div class="card"><h3>PREENCHER</h3><p class="muted">Benefício.</p></div>
+        <div class="card"><h3>PREENCHER</h3><p class="muted">Benefício.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="center reveal">Quem já usou</h2>
+      <div class="grid reveal">
+        <!-- PREENCHER: depoimento real (nunca inventar) -->
+        <figure class="card quote"><blockquote>“PREENCHER depoimento real.”</blockquote>
+          <figcaption><strong>Nome</strong>&nbsp;· contexto</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="oferta">
+    <div class="container">
+      <div class="offer reveal">
+        <h2>PREENCHER nome do produto</h2>
+        <p class="price"><small>R$</small> 27<small>,00</small></p>
+        <p class="muted">ou em até 12x no cartão</p>
+        <ul class="checks"><li>PREENCHER item</li><li>PREENCHER item</li><li>PREENCHER bônus</li></ul>
+        <a class="btn js-checkout" href="https://pay.kiwify.com.br/PREENCHER">Quero garantir meu acesso</a>
+        <p class="micro">Pagamento seguro pela Kiwify</p>
+      </div>
+      <div class="guarantee reveal">
+        <div class="seal">7d</div>
+        <p class="muted" style="margin:0">Garantia incondicional de 7 dias: se não gostar, peça o reembolso pela própria plataforma e receba 100% de volta.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container narrow faq">
+      <h2>Dúvidas frequentes</h2>
+      <details name="faq"><summary>Como recebo o acesso?</summary><p>Na hora, no e-mail usado na compra.</p></details>
+      <details name="faq"><summary>PREENCHER objeção</summary><p>PREENCHER resposta.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span class="js-year">2026</span> PREENCHER nome · CNPJ PREENCHER · <a href="mailto:PREENCHER">contato</a></p>
+    <p>Os resultados variam de pessoa para pessoa. Este site não faz parte do Facebook ou da Meta Inc.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp flutuante: só para sites institucionais/serviços. Apague em página de vendas.
+<a class="wa" href="https://wa.me/55PREENCHER?text=Ol%C3%A1!%20Vi%20o%20site" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+-->
+
+<script>
+// Ano do rodapé
+document.querySelectorAll('.js-year').forEach(e=>e.textContent=new Date().getFullYear());
+// Repassa UTMs/fbclid da URL para os links de checkout (atribuição da venda ao anúncio)
+(()=>{const q=new URLSearchParams(location.search);if(![...q].length)return;
+ document.querySelectorAll('a.js-checkout[href^="http"]').forEach(a=>{const u=new URL(a.href);q.forEach((v,k)=>{if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u})})();
+// Pixel: dispara InitiateCheckout no clique (só se o Pixel estiver instalado no <head>)
+document.querySelectorAll('a.js-checkout[href^="http"]').forEach(a=>a.addEventListener('click',()=>window.fbq&&fbq('track','InitiateCheckout')));
+// Fallback da animação de entrada para navegadores sem animation-timeline
+if(!CSS.supports('animation-timeline','view')&&'IntersectionObserver'in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}else if(!CSS.supports('animation-timeline','view')){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'))}
+</script>
+</body>
+</html>
