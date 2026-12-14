@@ -49,6 +49,7 @@ Puxe sozinho quando der:
 | Instagram/TikTok "link na bio" | Link na bio | §5 |
 | depois da compra/cadastro | Página de obrigado | §6 |
 | mostrar trabalhos | Portfólio | §7 |
+| loja/marca de roupas, moda, catálogo, coleção | Vitrine de moda | §8 |
 
 Leia o blueprint, escreva **a copy completa primeiro** (títulos, textos, botões,
 FAQ) e só depois o código. Copy boa é o que mais pesa no resultado. Regras:

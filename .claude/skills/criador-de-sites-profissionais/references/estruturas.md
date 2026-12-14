@@ -123,3 +123,42 @@ linha de resultado), seção "como trabalho" em 3 passos, depoimentos, contato.
 
 Escreva 3 opções, escolha a melhor e cite as outras duas no fim como ideia de
 teste A/B.
+
+## §8. Loja / marca de roupas (vitrine de moda)
+
+Site estático não processa pagamento nem controla estoque. Escolha com o
+usuário como a compra acontece e deixe isso claro na página:
+- **Vitrine + WhatsApp** (mais comum para marca pequena): cada peça tem botão
+  "Pedir no WhatsApp" com mensagem pronta (`Quero a peça X, tamanho __, cor __`).
+- **Vitrine + checkout externo**: link de pagamento por peça (Mercado Pago,
+  InfinitePay, Kiwify para produto físico, link da Shopify/Nuvemshop).
+- **Loja completa** (carrinho, frete, estoque): recomende Nuvemshop/Shopify e
+  use esta skill para a página de lançamento/coleção que leva até lá.
+
+Seções:
+1. **Hero editorial** — foto grande da coleção (modelo real, não banco de
+   imagem), nome da coleção e 1 frase de estilo: "Coleção Verão 27 · linho
+   que respira". Botão "Ver coleção".
+2. **Categorias** — 3–4 blocos com foto (Vestidos, Camisas, Calças,
+   Acessórios), em bento grid.
+3. **Vitrine** — grade de produtos: foto 4:5, segunda foto no hover (desktop),
+   nome, preço, "a partir de"/parcelamento, cores em bolinhas, botão de pedido.
+   2 colunas no celular, 4 no desktop. Filtro simples por categoria com
+   botões (`:has()` ou 10 linhas de JS), sem biblioteca.
+4. **Guia de medidas** — tabela HTML (P, M, G, GG com busto/cintura/quadril
+   em cm) e dica "Entre dois tamanhos? Fale com a gente". Reduz troca.
+5. **Sobre a marca** — história, onde é feito, tecido/produção. Personalidade
+   vende moda.
+6. **Prova social** — fotos de clientes usando (com autorização), feed do
+   Instagram como link (embed pesa).
+7. **Políticas** — frete e prazo, troca e devolução (o CDC dá 7 dias de
+   arrependimento em compra online), formas de pagamento.
+8. **Rodapé** — Instagram, WhatsApp, CNPJ, políticas.
+
+Design: fotos são 80% do resultado. Use as do usuário em WebP 4:5,
+`loading="lazy"`, `width/height` definidos; fundo neutro (off-white, areia,
+preto) e tipografia editorial (ex.: Fraunces ou Playfair + DM Sans). Deixe a
+cor vir das roupas, não da interface. Sem fotos reais, use blocos marcados
+`PREENCHER: foto` em vez de inventar produtos. JSON-LD `Product` por peça
+(nome, imagem, preço, `availability`) ajuda a aparecer no Google Shopping
+grátis.
