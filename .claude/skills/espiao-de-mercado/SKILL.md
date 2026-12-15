@@ -1,6 +1,6 @@
 ---
 name: espiao-de-mercado
-description: Espião de concorrentes do mercado de infoprodutos (e-books, cursos, mentorias, produtos digitais). Use quando o usuário pedir para espionar, estudar, mapear ou analisar concorrentes; descobrir quem está vendendo mais num nicho; ver anúncios, ofertas, preços, páginas de venda ou criativos de outros produtores; ou comparar o nosso produto com o mercado para melhorar a oferta. Gatilhos: "espião", "espionar", "concorrentes", "quem vende mais", "o que está bombando", "analisar mercado", "benchmark", "ver anúncios da concorrência", "/espiao-de-mercado".
+description: "Espião de concorrentes do mercado de infoprodutos (e-books, cursos, mentorias, produtos digitais). Use quando o usuário pedir para espionar, estudar, mapear ou analisar concorrentes; descobrir quem está vendendo mais num nicho; ver anúncios, ofertas, preços, páginas de venda ou criativos de outros produtores; ou comparar o nosso produto com o mercado para melhorar a oferta. Gatilhos: \"espião\", \"espionar\", \"concorrentes\", \"quem vende mais\", \"o que está bombando\", \"analisar mercado\", \"benchmark\", \"ver anúncios da concorrência\", \"/espiao-de-mercado\"."
 ---
 
 # Espião de Mercado
